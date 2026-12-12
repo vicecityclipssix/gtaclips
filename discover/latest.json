@@ -1,10 +1,26 @@
 {
- "updated": 1797099783,
+ "updated": 1797104898,
  "clips": [
+  {
+   "channel": "kaicenat",
+   "title": "Kevin Feige, the President of Marvel Studios pulls up to Kai Cenat's stream",
+   "views": 9487,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/TameUglyAdminSMOrc-6d8aTkAYJuwuWWOn",
+   "created": 1797099156
+  },
+  {
+   "channel": "kaicenat",
+   "title": "Robert Downey Jr accidentally ends Kai's stream \ud83d\ude02",
+   "views": 3265,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/ExcitedTubularMelonPraiseIt-2AA12gFagvu1g4qR",
+   "created": 1797103606
+  },
   {
    "channel": "illojuan",
    "title": "TIMING",
-   "views": 2380,
+   "views": 2520,
    "duration": 30.0,
    "url": "https://www.twitch.tv/illojuan/clip/UnusualApatheticOrcaTBCheesePull-HJa6Bw-WgVLOzm0Q",
    "created": 1797020924
@@ -12,7 +28,7 @@
   {
    "channel": "joe_bartolozzi",
    "title": "uh no i thibk id die?",
-   "views": 2275,
+   "views": 2465,
    "duration": 5.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/ColorfulEnjoyableOkapiDxCat-_ik-F_BGl8kMK1ah",
    "created": 1797022401
@@ -20,7 +36,7 @@
   {
    "channel": "clix",
    "title": "train",
-   "views": 1947,
+   "views": 2131,
    "duration": 60.0,
    "url": "https://www.twitch.tv/clix/clip/GlutenFreeDarlingLeopardPMSTwin-brJes4F92QkN3y1u",
    "created": 1797031124
@@ -28,7 +44,7 @@
   {
    "channel": "lacy",
    "title": "a",
-   "views": 1299,
+   "views": 1591,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/AgitatedDullGrassPeteZarollTie-R3swtgcAMA9M4S1h",
    "created": 1797037005
@@ -36,15 +52,23 @@
   {
    "channel": "jasontheween",
    "title": "Sound on the door",
-   "views": 1140,
+   "views": 1207,
    "duration": 7.0,
    "url": "https://www.twitch.tv/jasontheween/clip/DeafFurtiveBottleHoneyBadger-76Zu3dDMuHoaSdYu",
    "created": 1797032829
   },
   {
+   "channel": "kaicenat",
+   "title": "Kai Cenat asked Anthony Mackie what his favorite meme of himself is",
+   "views": 1146,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/CuteReliableDragonGingerPower-bEgfLr7BTYo-1hZp",
+   "created": 1797102438
+  },
+  {
    "channel": "joe_bartolozzi",
    "title": "Dogs' tail",
-   "views": 997,
+   "views": 1054,
    "duration": 34.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/SuperSmoggyAdminItsBoshyTime-hVGdbp0uH3bBKDG4",
    "created": 1797029336
@@ -52,7 +76,7 @@
   {
    "channel": "lacy",
    "title": "gh",
-   "views": 953,
+   "views": 981,
    "duration": 16.0,
    "url": "https://www.twitch.tv/lacy/clip/PrettyNiceGuanacoWTRuck-xAoiD-FvEQEUEEAU",
    "created": 1797043346
@@ -60,15 +84,31 @@
   {
    "channel": "illojuan",
    "title": "buena",
-   "views": 811,
+   "views": 876,
    "duration": 5.0,
    "url": "https://www.twitch.tv/illojuan/clip/FineGoodDotterelKeepo-KA6quqAqSe1tW27g",
    "created": 1797026432
   },
   {
+   "channel": "kaicenat",
+   "title": "RDJ Arrives",
+   "views": 805,
+   "duration": 44.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/KnottySoftMomGingerPower-RhrKVpl670yvWW2_",
+   "created": 1797103505
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "dinner",
+   "views": 737,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/FreezingObedientHamsterFutureMan-htb6z8e4wnmPIUT5",
+   "created": 1797066202
+  },
+  {
    "channel": "hutchmf",
    "title": "LARGE ENTHUSIASTIC MAN TRIES PATH OF EXILE 2! BE GENTLE! #ad !poe2",
-   "views": 616,
+   "views": 653,
    "duration": 30.0,
    "url": "https://www.twitch.tv/hutchmf/clip/SaltyDreamyMoonNomNom-DnHbUMdqFqhog55U",
    "created": 1797020190
@@ -76,7 +116,7 @@
   {
    "channel": "illojuan",
    "title": "Andres siendo Andres",
-   "views": 604,
+   "views": 650,
    "duration": 16.0,
    "url": "https://www.twitch.tv/illojuan/clip/ShinyExpensiveCarabeefWutFace-zquVr_A91Wtx155S",
    "created": 1797020199
@@ -84,47 +124,63 @@
   {
    "channel": "tfue",
    "title": "Instant Melt",
-   "views": 603,
+   "views": 623,
    "duration": 30.0,
    "url": "https://www.twitch.tv/tfue/clip/BlueTallSardineKappaWealth-y-sp1xcWA9Mrk3MZ",
    "created": 1797046877
   },
   {
+   "channel": "kaicenat",
+   "title": "\ud83c\udf7f",
+   "views": 615,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AbstruseGoldenClamPrimeMe-TmufiyMS27n1NCti",
+   "created": 1797026399
+  },
+  {
    "channel": "jasontheween",
    "title": "rizz jason",
-   "views": 568,
+   "views": 605,
    "duration": 12.0,
    "url": "https://www.twitch.tv/jasontheween/clip/TubularUnusualMeatloafHassanChop-1sVrh2M1Jkh-YwSb",
    "created": 1797028980
   },
   {
-   "channel": "ohnepixel",
-   "title": "dinner",
-   "views": 498,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/FreezingObedientHamsterFutureMan-htb6z8e4wnmPIUT5",
-   "created": 1797066202
-  },
-  {
    "channel": "clix",
    "title": "Mads",
-   "views": 438,
+   "views": 462,
    "duration": 60.0,
    "url": "https://www.twitch.tv/clix/clip/IgnorantFairFiddleheadsUWot-iCQarQ5mCop1x7YA",
    "created": 1797039373
   },
   {
+   "channel": "kaicenat",
+   "title": "Letitia Wright, Wyatt Russell, and Kathryn Newton on Kai Cenat's Stream",
+   "views": 436,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/TangentialEndearingKoupreyKreygasm--HBBonV0vH9DZ7cA",
+   "created": 1797101636
+  },
+  {
    "channel": "illojuan",
    "title": "tremendo QR",
-   "views": 413,
+   "views": 432,
    "duration": 33.0,
    "url": "https://www.twitch.tv/illojuan/clip/FriendlyMoldyCattleANELE-MM96Rt7yLK9txwr2",
    "created": 1797022947
   },
   {
+   "channel": "kaicenat",
+   "title": "no way kia",
+   "views": 418,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/TriumphantMoistSquirrelPupper-6CyewMF5l-_NMy3z",
+   "created": 1797033793
+  },
+  {
    "channel": "illojuan",
    "title": "MIRA EL TONTO",
-   "views": 332,
+   "views": 348,
    "duration": 8.0,
    "url": "https://www.twitch.tv/illojuan/clip/StrongBadNuggetsDAESuppy-qNF6GmEDFXSYZ8t1",
    "created": 1797025859
@@ -132,79 +188,95 @@
   {
    "channel": "lacy",
    "title": "Lacy gets 1 in a krillion",
-   "views": 324,
+   "views": 340,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/SuperKnottyMonitorBibleThump-m9NGqT8i6Dt7A5BB",
    "created": 1797034348
   },
   {
-   "channel": "kaicenat",
-   "title": "\ud83c\udf7f",
-   "views": 272,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AbstruseGoldenClamPrimeMe-TmufiyMS27n1NCti",
-   "created": 1797026399
-  },
-  {
-   "channel": "jasontheween",
-   "title": "\ud83d\ude02",
-   "views": 253,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/PricklyBlueSalmonWOOP-gRAFGTESbNfS8VC5",
-   "created": 1797028732
-  },
-  {
-   "channel": "clix",
-   "title": "winner",
-   "views": 247,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/LivelyCoweringPlumageResidentSleeper-CfUYoRIy0B80mYrZ",
-   "created": 1797075722
-  },
-  {
-   "channel": "illojuan",
-   "title": "pavo",
-   "views": 238,
-   "duration": 47.0,
-   "url": "https://www.twitch.tv/illojuan/clip/RockySparklyTermiteCclamChamp--btSnlAMV0sgdkVn",
-   "created": 1797029638
-  },
-  {
-   "channel": "kaicenat",
-   "title": ".",
-   "views": 226,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SneakyAmazonianBillDxCat-PYJobSDoDssCAgZW",
-   "created": 1797014943
-  },
-  {
    "channel": "ohnepixel",
    "title": "mac10guy",
-   "views": 226,
+   "views": 317,
    "duration": 19.0,
    "url": "https://www.twitch.tv/ohnepixel/clip/ViscousRoughLyrebirdItsBoshyTime-8OltQoqkYSaNdwbn",
    "created": 1797067850
   },
   {
+   "channel": "clix",
+   "title": "winner",
+   "views": 298,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/LivelyCoweringPlumageResidentSleeper-CfUYoRIy0B80mYrZ",
+   "created": 1797075722
+  },
+  {
+   "channel": "jasontheween",
+   "title": "\ud83d\ude02",
+   "views": 265,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/PricklyBlueSalmonWOOP-gRAFGTESbNfS8VC5",
+   "created": 1797028732
+  },
+  {
    "channel": "kaicenat",
-   "title": "funny affff lol",
-   "views": 205,
-   "duration": 36.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/OddDaintyAubergineUnSane-Twr_ShjZ0vkmLsuI",
-   "created": 1797017389
+   "title": "President of Marvel talks about possibility of miles morales in doomsday",
+   "views": 256,
+   "duration": 37.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/ImpartialGiantAlfalfaDendiFace-HH9ul1CzueiRLsrS",
+   "created": 1797099408
+  },
+  {
+   "channel": "illojuan",
+   "title": "pavo",
+   "views": 254,
+   "duration": 47.0,
+   "url": "https://www.twitch.tv/illojuan/clip/RockySparklyTermiteCclamChamp--btSnlAMV0sgdkVn",
+   "created": 1797029638
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "niko in ohne chat",
+   "views": 223,
+   "duration": 42.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC",
+   "created": 1797068318
+  },
+  {
+   "channel": "kaicenat",
+   "title": "LMAO",
+   "views": 217,
+   "duration": 21.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/OnerousNurturingBaguetteSmoocherZ-DgzIJCIO_yFmYTzI",
+   "created": 1797022711
   },
   {
    "channel": "lacy",
    "title": "Lacy Speaks On Getting Finnesed In The Bahamas! \ud83d\ude02",
-   "views": 198,
+   "views": 212,
    "duration": 40.0,
    "url": "https://www.twitch.tv/lacy/clip/AttractiveFlaccidChamoisGrammarKing-6r4e_odYt5rDz9Ai",
    "created": 1797039482
   },
   {
+   "channel": "kaicenat",
+   "title": "Kai's top clips",
+   "views": 201,
+   "duration": 16.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/KathishCautiousFungusBudStar-4xYXg0me5VXmJO1E",
+   "created": 1797098700
+  },
+  {
+   "channel": "kaicenat",
+   "title": "Kai Cenat tries to get the entire Avengers cast to pay attention to him",
+   "views": 187,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/BashfulSneakyCrowBrainSlug-UaE0-lsuwRXEa0vH",
+   "created": 1797103453
+  },
+  {
    "channel": "illojuan",
    "title": "Tamaulipas",
-   "views": 180,
+   "views": 185,
    "duration": 32.0,
    "url": "https://www.twitch.tv/illojuan/clip/GlutenFreeShortDolphinRiPepperonis-0V4fvtshwAi_MLHJ",
    "created": 1797021298
@@ -212,23 +284,15 @@
   {
    "channel": "jasontheween",
    "title": "yugi mail",
-   "views": 174,
+   "views": 180,
    "duration": 25.0,
    "url": "https://www.twitch.tv/jasontheween/clip/BoxySassyShrimpBudBlast-ReeL1yW6TwUAXiZ_",
    "created": 1797026972
   },
   {
-   "channel": "tfue",
-   "title": "aimbot?",
-   "views": 169,
-   "duration": 15.0,
-   "url": "https://www.twitch.tv/tfue/clip/TubularEmpathicBulgogiPanicBasket-a_EMePRvY6VNH9oD",
-   "created": 1797014242
-  },
-  {
    "channel": "clix",
    "title": "pitste token",
-   "views": 163,
+   "views": 167,
    "duration": 9.0,
    "url": "https://www.twitch.tv/clix/clip/PoisedImpossibleKleeYee-ll0OG0C5_iUia6bG",
    "created": 1797038492
@@ -236,247 +300,263 @@
   {
    "channel": "clix",
    "title": "disney scavenger hunt final round",
-   "views": 161,
+   "views": 165,
    "duration": 60.0,
    "url": "https://www.twitch.tv/clix/clip/AdventurousUnusualVanillaStrawBeary-rpw5EwuTMh7aSbZn",
    "created": 1797025678
   },
   {
+   "channel": "ohnepixel",
+   "title": "donk-cs2-major-deaths",
+   "views": 164,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/InventiveCrepuscularBorkChocolateRain-lhEejafYwnQxyRpM",
+   "created": 1797069450
+  },
+  {
    "channel": "illojuan",
    "title": "ataque",
-   "views": 157,
+   "views": 160,
    "duration": 21.0,
    "url": "https://www.twitch.tv/illojuan/clip/SuspiciousSmilingCarabeefJonCarnage-3LK0RDS-GA0MlwTW",
    "created": 1797029599
   },
   {
-   "channel": "ohnepixel",
-   "title": "niko in ohne chat",
-   "views": 155,
-   "duration": 42.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/RelentlessSpineyKoupreyBleedPurple-_VB_eC8z5HObQkfC",
-   "created": 1797068318
-  },
-  {
    "channel": "joe_bartolozzi",
    "title": "joe bart watched sinsTV",
-   "views": 145,
+   "views": 156,
    "duration": 40.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/CuteRenownedBeaverFeelsBadMan-rc6c8H3HXyuR9Xam",
    "created": 1797025210
   },
   {
-   "channel": "illojuan",
-   "title": "nopueDOU",
-   "views": 139,
-   "duration": 8.0,
-   "url": "https://www.twitch.tv/illojuan/clip/BloodyCheerfulSandwichKappaPride-_WulAQgHweAPIUC5",
-   "created": 1797028106
-  },
-  {
-   "channel": "jasontheween",
-   "title": "another orb",
-   "views": 138,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/DeadBrainyFinchHassaanChop-1aHxEb29OkySDtRa",
-   "created": 1797033135
-  },
-  {
    "channel": "clix",
    "title": ".",
-   "views": 127,
+   "views": 155,
    "duration": 60.0,
    "url": "https://www.twitch.tv/clix/clip/MildDarlingOxBCWarrior-cINH0bGLHwFFPaeT",
    "created": 1797075831
   },
   {
    "channel": "kaicenat",
-   "title": "\u043a\u0430\u0439 \u0441\u0435\u043d\u0430\u0442 \u043f\u0440\u043e \u0440\u0430\u0432\u0448\u0430\u043d\u0430",
-   "views": 126,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/PreciousCoweringSwallowPeteZarollTie-r9-Xe92SzN7FPVfN",
-   "created": 1797017667
-  },
-  {
-   "channel": "tfue",
-   "title": "nasty work",
-   "views": 118,
-   "duration": 46.0,
-   "url": "https://www.twitch.tv/tfue/clip/DaintyHedonisticChickenBCouch-N5aP5TdreXW5WlOL",
-   "created": 1797013501
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "donk-cs2-major-deaths",
-   "views": 118,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/InventiveCrepuscularBorkChocolateRain-lhEejafYwnQxyRpM",
-   "created": 1797069450
-  },
-  {
-   "channel": "lacy",
-   "title": "marlon",
-   "views": 115,
-   "duration": 40.0,
-   "url": "https://www.twitch.tv/lacy/clip/SpinelessCogentCamelYee-gIGQ-0a7IiHu5h_D",
-   "created": 1797016119
-  },
-  {
-   "channel": "illojuan",
-   "title": "acuatrico",
-   "views": 112,
-   "duration": 34.0,
-   "url": "https://www.twitch.tv/illojuan/clip/ProductiveRespectfulMarjoramFreakinStinkin-3EG3pHGE7Y9el2SX",
-   "created": 1797032498
+   "title": "Sue Storm impressing Kai",
+   "views": 153,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
+   "created": 1797030901
   },
   {
    "channel": "jasontheween",
-   "title": "jtw catrnado & nat truth or drink",
-   "views": 107,
+   "title": "another orb",
+   "views": 146,
+   "duration": 20.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/DeadBrainyFinchHassaanChop-1aHxEb29OkySDtRa",
+   "created": 1797033135
+  },
+  {
+   "channel": "kaicenat",
+   "title": "?",
+   "views": 145,
+   "duration": 59.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/SuccessfulCovertBatKappaClaus-s0plMSBTv0FAUSbQ",
+   "created": 1797018912
+  },
+  {
+   "channel": "illojuan",
+   "title": "nopueDOU",
+   "views": 143,
+   "duration": 8.0,
+   "url": "https://www.twitch.tv/illojuan/clip/BloodyCheerfulSandwichKappaPride-_WulAQgHweAPIUC5",
+   "created": 1797028106
+  },
+  {
+   "channel": "kaicenat",
+   "title": "why",
+   "views": 138,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/LuckyBetterArugulaDendiFace-L1PQXG6F69hCTlZt",
-   "created": 1797028351
+   "url": "https://www.twitch.tv/kaicenat/clip/AdventurousMushyPidgeonKreygasm-VZvuNAXHjbvzE1mC",
+   "created": 1797024129
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "chess world champion cs2 skins",
+   "views": 128,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/PluckyHandsomeKoalaPunchTrees-P7yyVkczLuzQt0wa",
+   "created": 1797069627
   },
   {
    "channel": "clix",
    "title": ".",
-   "views": 106,
+   "views": 126,
    "duration": 32.0,
    "url": "https://www.twitch.tv/clix/clip/MoralIgnorantCrowBCouch-BnMsiDeNiyOBnVMJ",
    "created": 1797077102
   },
   {
-   "channel": "kaicenat",
-   "title": "no way kia",
-   "views": 101,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/TriumphantMoistSquirrelPupper-6CyewMF5l-_NMy3z",
-   "created": 1797033793
-  },
-  {
-   "channel": "clix",
-   "title": "30k for both moms",
-   "views": 101,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/ShinyBovineLampRiPepperonis-xlgZ3hBk_HeA3nmh",
-   "created": 1797076034
-  },
-  {
    "channel": "teegrizzley",
    "title": "get bk not sit bk",
-   "views": 99,
+   "views": 125,
    "duration": 60.0,
    "url": "https://www.twitch.tv/teegrizzley/clip/ColorfulSteamyPizzaJebaited-A7KJ7_0aaI3nbdOC",
    "created": 1797067105
   },
   {
+   "channel": "clix",
+   "title": "30k for both moms",
+   "views": 122,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/ShinyBovineLampRiPepperonis-xlgZ3hBk_HeA3nmh",
+   "created": 1797076034
+  },
+  {
+   "channel": "kaicenat",
+   "title": ":D",
+   "views": 119,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AverageCalmMarrowNerfRedBlaster-_0OrA-5ymHdUedQj",
+   "created": 1797027078
+  },
+  {
+   "channel": "kaicenat",
+   "title": ":D",
+   "views": 119,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AverageCalmMarrowNerfRedBlaster-_0OrA-5ymHdUedQj",
+   "created": 1797027078
+  },
+  {
+   "channel": "jasontheween",
+   "title": "jtw catrnado & nat truth or drink",
+   "views": 115,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/LuckyBetterArugulaDendiFace-L1PQXG6F69hCTlZt",
+   "created": 1797028351
+  },
+  {
+   "channel": "illojuan",
+   "title": "acuatrico",
+   "views": 115,
+   "duration": 34.0,
+   "url": "https://www.twitch.tv/illojuan/clip/ProductiveRespectfulMarjoramFreakinStinkin-3EG3pHGE7Y9el2SX",
+   "created": 1797032498
+  },
+  {
+   "channel": "kaicenat",
+   "title": "tt",
+   "views": 108,
+   "duration": 7.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/RoundTangentialButterTBTacoRight-aldcIVP7z_dFQgpw",
+   "created": 1797034179
+  },
+  {
    "channel": "lacy",
    "title": "o",
-   "views": 99,
+   "views": 106,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/CuteFastLouseSoBayed-goSANYyQsyDv3svJ",
    "created": 1797034554
   },
   {
+   "channel": "kaicenat",
+   "title": "rdj",
+   "views": 104,
+   "duration": 18.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AwkwardDrabGullFunRun-GbNf6CaWt0mOpyJb",
+   "created": 1797103659
+  },
+  {
    "channel": "joe_bartolozzi",
    "title": "hes gonna marry ron?",
-   "views": 97,
+   "views": 103,
    "duration": 29.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/SullenIntelligentStingrayTF2John-8HC2AitWcPkGmRpI",
    "created": 1797032435
   },
   {
    "channel": "clix",
-   "title": "CLIXMAS DAY 8",
-   "views": 91,
+   "title": "train speech",
+   "views": 98,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/SlickMushyLocustPlanking-3VMLB_MLXDlywORg",
+   "created": 1797076247
+  },
+  {
+   "channel": "kaicenat",
+   "title": "hi",
+   "views": 94,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/clix/clip/SteamyCuriousBunnyAMPTropPunch-WFvIGt218tyKoVt1",
-   "created": 1797035506
+   "url": "https://www.twitch.tv/kaicenat/clip/CredulousTsundereOwlGrammarKing-aT7rUjcpBgXWqpTA",
+   "created": 1797020806
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "4k no mistakes",
+   "views": 94,
+   "duration": 25.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/AggressiveAmusedFoxAMPEnergy-P-9UGgFNDR7_w1rv",
+   "created": 1797070520
+  },
+  {
+   "channel": "jasontheween",
+   "title": "rattled by the song",
+   "views": 93,
+   "duration": 17.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/UnusualRockyWallabyPraiseIt-wLb2qZCmnjM5uV9a",
+   "created": 1797048292
+  },
+  {
+   "channel": "jasontheween",
+   "title": "shrimp",
+   "views": 93,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/TriumphantBloodyGalagoUnSane-WkEozwW5jX6IvyyD",
+   "created": 1797033896
+  },
+  {
+   "channel": "jasontheween",
+   "title": "just fried my shit",
+   "views": 92,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/PlausibleSwissFungusFutureMan-YP3QtnGrmYydxCn6",
+   "created": 1797041125
+  },
+  {
+   "channel": "kaicenat",
+   "title": "aura",
+   "views": 91,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/GrotesqueBitterBubbleteaHassaanChop-0ArKXiVMm2bdPUnW",
+   "created": 1797032197
   },
   {
    "channel": "illojuan",
    "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
-   "views": 89,
+   "views": 91,
    "duration": 44.0,
    "url": "https://www.twitch.tv/illojuan/clip/EnthusiasticBoxyPuppyLitFam-9EO8zwUsHkqEH2uq",
    "created": 1797034107
   },
   {
    "channel": "kaicenat",
-   "title": "LMAO",
-   "views": 87,
-   "duration": 21.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/OnerousNurturingBaguetteSmoocherZ-DgzIJCIO_yFmYTzI",
-   "created": 1797022711
+   "title": "bro thinks he know what they are saying\ud83d\ude2d\u270c\ufe0f",
+   "views": 90,
+   "duration": 27.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AliveEasyFriseeCoolStoryBro-ij9Q9k7XpLZycheE",
+   "created": 1797025014
   },
   {
    "channel": "ohnepixel",
-   "title": "chess world champion cs2 skins",
-   "views": 87,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/PluckyHandsomeKoalaPunchTrees-P7yyVkczLuzQt0wa",
-   "created": 1797069627
-  },
-  {
-   "channel": "jasontheween",
-   "title": "rattled by the song",
-   "views": 86,
-   "duration": 17.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/UnusualRockyWallabyPraiseIt-wLb2qZCmnjM5uV9a",
-   "created": 1797048292
-  },
-  {
-   "channel": "clix",
-   "title": "train speech",
-   "views": 85,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/SlickMushyLocustPlanking-3VMLB_MLXDlywORg",
-   "created": 1797076247
-  },
-  {
-   "channel": "jasontheween",
-   "title": "just fried my shit",
+   "title": "pgl prod",
    "views": 84,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/PlausibleSwissFungusFutureMan-YP3QtnGrmYydxCn6",
-   "created": 1797041125
-  },
-  {
-   "channel": "jasontheween",
-   "title": "shrimp",
-   "views": 84,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/TriumphantBloodyGalagoUnSane-WkEozwW5jX6IvyyD",
-   "created": 1797033896
-  },
-  {
-   "channel": "illojuan",
-   "title": "geoff catador",
-   "views": 79,
-   "duration": 23.0,
-   "url": "https://www.twitch.tv/illojuan/clip/DifferentSquareSpindleTwitchRPG-zHgHyMVOtU9640L2",
-   "created": 1797013545
-  },
-  {
-   "channel": "kaicenat",
-   "title": "?",
-   "views": 78,
-   "duration": 59.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SuccessfulCovertBatKappaClaus-s0plMSBTv0FAUSbQ",
-   "created": 1797018912
-  },
-  {
-   "channel": "clix",
-   "title": "are we deadass rn",
-   "views": 76,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/clix/clip/NurturingSwissWhaleKappaPride-AubTakqfYMCqFulV",
-   "created": 1797028160
+   "duration": 25.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/DrabMagnificentCasettePJSugar-BVY5_hYWP7L9FSjr",
+   "created": 1797072524
   },
   {
    "channel": "ohnepixel",
    "title": "Kscerato 1v3 3K",
-   "views": 74,
+   "views": 81,
    "duration": 14.0,
    "url": "https://www.twitch.tv/ohnepixel/clip/AmazonianViscousEndiveGrammarKing-MfmYNJf1cmcmSqlJ",
    "created": 1797082416
@@ -484,143 +564,159 @@
   {
    "channel": "lacy",
    "title": "? what",
-   "views": 73,
+   "views": 79,
    "duration": 60.0,
    "url": "https://www.twitch.tv/lacy/clip/PrettiestDelightfulCobblerPJSugar-I8vjiiqMytyvqSy5",
    "created": 1797036888
   },
   {
-   "channel": "kaicenat",
-   "title": "Sue Storm impressing Kai",
-   "views": 68,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/YummyGenerousSparrowSeemsGood-tMd5ZGHtcMc5wuhX",
-   "created": 1797030901
+   "channel": "clix",
+   "title": "are we deadass rn",
+   "views": 79,
+   "duration": 5.0,
+   "url": "https://www.twitch.tv/clix/clip/NurturingSwissWhaleKappaPride-AubTakqfYMCqFulV",
+   "created": 1797028160
   },
   {
    "channel": "jasontheween",
    "title": "jasontheween 10/10 asmr",
-   "views": 68,
+   "views": 77,
    "duration": 56.0,
    "url": "https://www.twitch.tv/jasontheween/clip/BusyIntelligentSashimiAliens-PwYpNdNjSkB4HPCQ",
    "created": 1797049251
   },
   {
    "channel": "ohnepixel",
-   "title": "4k no mistakes",
-   "views": 64,
-   "duration": 25.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/AggressiveAmusedFoxAMPEnergy-P-9UGgFNDR7_w1rv",
-   "created": 1797070520
+   "title": "\ud83d\udd34FURIA VS 1WIN [SEMIFINAL] PGL MAJOR SINGAPORE 2026\ud83d\udd34",
+   "views": 72,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/SullenRepleteMouseSpicyBoy-aertjVZajn8IewX_",
+   "created": 1797073503
+  },
+  {
+   "channel": "kaicenat",
+   "title": "theblackskater appearance in captain america civil war x kai marvel movie marathon",
+   "views": 71,
+   "duration": 21.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/RoundInexpensiveCrabsCurseLit-DJl-ciWGcX9G4JVj",
+   "created": 1797037883
+  },
+  {
+   "channel": "kaicenat",
+   "title": "doom",
+   "views": 70,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/SlipperyNimbleGrassBrainSlug-vUy54DuugnnMa9uV",
+   "created": 1797033449
+  },
+  {
+   "channel": "jasontheween",
+   "title": "lol",
+   "views": 68,
+   "duration": 39.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/HelplessDarlingPartridgeTBTacoRight-5SWEFAGMi9qefA5v",
+   "created": 1797033132
   },
   {
    "channel": "clix",
    "title": "W TRAINNN",
-   "views": 64,
+   "views": 66,
    "duration": 21.0,
    "url": "https://www.twitch.tv/clix/clip/AmorphousBeautifulEggWTRuck-2s94Vk_ofmgquslk",
    "created": 1797030591
   },
   {
    "channel": "ohnepixel",
-   "title": "pgl prod",
-   "views": 63,
-   "duration": 25.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/DrabMagnificentCasettePJSugar-BVY5_hYWP7L9FSjr",
-   "created": 1797072524
+   "title": "ai-people-guessing",
+   "views": 65,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/PlumpIgnorantCattleBleedPurple-Hbfnbba247ykfMkO",
+   "created": 1797080271
   },
   {
    "channel": "lacy",
    "title": "Lacy call\u2019s Tyson a fruad and proceed\u2019s to call him out\ud83d\ude33",
-   "views": 63,
+   "views": 64,
    "duration": 42.0,
    "url": "https://www.twitch.tv/lacy/clip/BelovedSneakyKathyBatChest-iz7ld9SvGYuwEJZp",
    "created": 1797044276
   },
   {
    "channel": "kaicenat",
-   "title": "damm",
-   "views": 61,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AstuteKathishDonkeyVoteYea-DaAOHW41ix9pR9va",
-   "created": 1797015199
+   "title": "Rakai442",
+   "views": 63,
+   "duration": 41.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/TransparentKawaiiPineappleBlargNaut-GGVaMcAUaMV3iFXF",
+   "created": 1797059297
   },
   {
-   "channel": "kaicenat",
-   "title": "why",
-   "views": 61,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AdventurousMushyPidgeonKreygasm-VZvuNAXHjbvzE1mC",
-   "created": 1797024129
-  },
-  {
-   "channel": "jasontheween",
-   "title": "lol",
-   "views": 61,
-   "duration": 39.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/HelplessDarlingPartridgeTBTacoRight-5SWEFAGMi9qefA5v",
-   "created": 1797033132
+   "channel": "ohnepixel",
+   "title": "launders-gift",
+   "views": 63,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/BlazingCuteDonkeyVoHiYo-z2WwuqOM1fbnBEP1",
+   "created": 1797085115
   },
   {
    "channel": "joe_bartolozzi",
    "title": "joe talks about ron",
-   "views": 58,
+   "views": 63,
    "duration": 40.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/TenaciousTrappedFoxOneHand-abVVCuhaEh_MiRyO",
    "created": 1797033328
   },
   {
    "channel": "kaicenat",
-   "title": ":D",
-   "views": 57,
+   "title": "Hannah John-Kamen on Kai Cenat's Stream",
+   "views": 61,
+   "duration": 58.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/CrispyGeniusLyrebirdPartyTime-eN44rpFLwBfdxZUI",
+   "created": 1797101898
+  },
+  {
+   "channel": "jasontheween",
+   "title": "muk muk",
+   "views": 61,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AverageCalmMarrowNerfRedBlaster-_0OrA-5ymHdUedQj",
-   "created": 1797027078
+   "url": "https://www.twitch.tv/jasontheween/clip/GloriousTentativeDiscDeIlluminati-9hkCu0tb6Cgv97au",
+   "created": 1797033784
+  },
+  {
+   "channel": "hutchmf",
+   "title": "We got the HutchMF Reaction",
+   "views": 60,
+   "duration": 24.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/FreezingLivelyCocoaAMPTropPunch-sbDC5RQFTwzF9wIz",
+   "created": 1797090857
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "circler arena",
+   "views": 60,
+   "duration": 38.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/SnappyInterestingPicklesWholeWheat-0RnwSqspjEWH1aQL",
+   "created": 1797079133
   },
   {
    "channel": "lacy",
    "title": "u read my chat \ud83e\udd79",
-   "views": 56,
+   "views": 58,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/FuriousTardyOctopusDendiFace-thGovwb2gKC5801-",
    "created": 1797034582
   },
   {
    "channel": "ohnepixel",
-   "title": "\ud83d\udd34FURIA VS 1WIN [SEMIFINAL] PGL MAJOR SINGAPORE 2026\ud83d\udd34",
-   "views": 54,
+   "title": "\ud83d\udd34FURIA 1:0 ONE [SEMIFINAL] PGL MAJOR SINGAPORE 2026\ud83d\udd34",
+   "views": 55,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/SullenRepleteMouseSpicyBoy-aertjVZajn8IewX_",
-   "created": 1797073503
-  },
-  {
-   "channel": "jasontheween",
-   "title": "muk muk",
-   "views": 54,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/GloriousTentativeDiscDeIlluminati-9hkCu0tb6Cgv97au",
-   "created": 1797033784
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "ai-people-guessing",
-   "views": 53,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/PlumpIgnorantCattleBleedPurple-Hbfnbba247ykfMkO",
-   "created": 1797080271
-  },
-  {
-   "channel": "kaicenat",
-   "title": "hi",
-   "views": 51,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/CredulousTsundereOwlGrammarKing-aT7rUjcpBgXWqpTA",
-   "created": 1797020806
+   "url": "https://www.twitch.tv/ohnepixel/clip/IcyMotionlessTroutDerp-ztAE0p1IfTgihI75",
+   "created": 1797081914
   },
   {
    "channel": "jasontheween",
    "title": "glove",
-   "views": 51,
+   "views": 55,
    "duration": 30.0,
    "url": "https://www.twitch.tv/jasontheween/clip/PlacidGleamingAsteriskStinkyCheese-IiNREvlZOzESgsJa",
    "created": 1797033841
@@ -628,199 +724,191 @@
   {
    "channel": "joe_bartolozzi",
    "title": "Noway Joe wants to do this",
-   "views": 50,
+   "views": 55,
    "duration": 10.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/HyperSpunkyGoldfishKeepo-N1ZYsrPZoW-HWjKL",
    "created": 1797028191
   },
   {
+   "channel": "kaicenat",
+   "title": "Man boy",
+   "views": 54,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/AbnegateBlazingGrasshopperBudStar-DSOwlvPmGgRpraXZ",
+   "created": 1797020982
+  },
+  {
+   "channel": "kaicenat",
+   "title": "avengers gonna be in kai\u2019s stream",
+   "views": 53,
+   "duration": 26.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/FilthyFragileMuleStinkyCheese-uBPZrXU8bhtHzLhi",
+   "created": 1797096741
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "lil reep",
+   "views": 51,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/BrightDifficultYogurtSmoocherZ-BUmMIhVXW67SM_Va",
+   "created": 1797050560
+  },
+  {
    "channel": "illojuan",
    "title": "Thunderstruck ma G",
-   "views": 49,
+   "views": 51,
    "duration": 10.0,
    "url": "https://www.twitch.tv/illojuan/clip/EnticingFilthySandstormNerfBlueBlaster-77XMr7qbyMhaLcjH",
    "created": 1797019323
   },
   {
    "channel": "ohnepixel",
-   "title": "launders-gift",
-   "views": 48,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/BlazingCuteDonkeyVoHiYo-z2WwuqOM1fbnBEP1",
-   "created": 1797085115
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "Ohnepixel ace",
-   "views": 47,
-   "duration": 48.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/RespectfulSullenCakeChocolateRain-y9jlaKmRksJxo_xi",
-   "created": 1797074757
+   "title": "rick rolled",
+   "views": 50,
+   "duration": 25.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/SavageInspiringMangoOSsloth-BktmSsgzAYW-T43v",
+   "created": 1797083248
   },
   {
    "channel": "jasontheween",
    "title": "hujnm",
-   "views": 47,
+   "views": 50,
    "duration": 30.0,
    "url": "https://www.twitch.tv/jasontheween/clip/MiniatureTardyFriseeTwitchRPG-SmnUbqYJMIYmXt86",
    "created": 1797025631
   },
   {
    "channel": "kaicenat",
-   "title": "aura",
-   "views": 46,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/GrotesqueBitterBubbleteaHassaanChop-0ArKXiVMm2bdPUnW",
-   "created": 1797032197
+   "title": "kai is getting roasted by his own chat",
+   "views": 49,
+   "duration": 32.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/EnchantingAnimatedCoyoteTooSpicy-gnX9e9v22Yy8oqEM",
+   "created": 1797096553
   },
   {
-   "channel": "hutchmf",
-   "title": "We got the HutchMF Reaction",
-   "views": 46,
-   "duration": 24.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/FreezingLivelyCocoaAMPTropPunch-sbDC5RQFTwzF9wIz",
-   "created": 1797090857
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "\ud83d\udd34FURIA 1:0 ONE [SEMIFINAL] PGL MAJOR SINGAPORE 2026\ud83d\udd34",
-   "views": 45,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/IcyMotionlessTroutDerp-ztAE0p1IfTgihI75",
-   "created": 1797081914
+   "channel": "kaicenat",
+   "title": "Kai's top clips",
+   "views": 49,
+   "duration": 5.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/SpikyOpenDinosaurAllenHuhu-EYA6YJBdgwCAnV6Q",
+   "created": 1797098448
   },
   {
    "channel": "ohnepixel",
-   "title": "circler arena",
-   "views": 45,
-   "duration": 38.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/SnappyInterestingPicklesWholeWheat-0RnwSqspjEWH1aQL",
-   "created": 1797079133
+   "title": "ax1le ace",
+   "views": 49,
+   "duration": 40.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/HotSaltyOrcaRitzMitz-7uM7BaNOE9fhihcD",
+   "created": 1797083960
+  },
+  {
+   "channel": "kaicenat",
+   "title": "Robert Downey Jr. ends Kai Cenat's Stream",
+   "views": 48,
+   "duration": 27.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/CallousInquisitivePlumberSpicyBoy-eBuTBPrRVlh7NVHs",
+   "created": 1797104180
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "Ohnepixel ace",
+   "views": 48,
+   "duration": 48.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/RespectfulSullenCakeChocolateRain-y9jlaKmRksJxo_xi",
+   "created": 1797074757
+  },
+  {
+   "channel": "jasontheween",
+   "title": "1",
+   "views": 47,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/TalentedHomelyDaikonTheTarFu-CBkdQ5wtSX4LJPsh",
+   "created": 1797027771
+  },
+  {
+   "channel": "kaicenat",
+   "title": "Kai Cenat's Top Clips of 2026",
+   "views": 46,
+   "duration": 37.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/TastyPrettiestAmazonCharlietheUnicorn-g4y3PnMIYpMmD5NJ",
+   "created": 1797098502
   },
   {
    "channel": "lacy",
    "title": "lacy reacts to jason song",
-   "views": 44,
+   "views": 46,
    "duration": 52.0,
    "url": "https://www.twitch.tv/lacy/clip/TubularQuaintRamenOSsloth-CwwU2TVY97fIIhq8",
    "created": 1797022004
   },
   {
    "channel": "jasontheween",
-   "title": "1",
-   "views": 44,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/TalentedHomelyDaikonTheTarFu-CBkdQ5wtSX4LJPsh",
-   "created": 1797027771
+   "title": "Jason reacting to himself",
+   "views": 46,
+   "duration": 16.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/AbrasiveGoodTrollANELE-pxD_Ht6x_UB9mpa1",
+   "created": 1797029073
   },
   {
-   "channel": "teegrizzley",
-   "title": "lil reep",
-   "views": 43,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/BrightDifficultYogurtSmoocherZ-BUmMIhVXW67SM_Va",
-   "created": 1797050560
+   "channel": "jasontheween",
+   "title": "\u2026.",
+   "views": 46,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/ObliquePlainRedpandaHotPokket-shWGOvyzFs9mDziC",
+   "created": 1797032919
+  },
+  {
+   "channel": "illojuan",
+   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
+   "views": 46,
+   "duration": 44.0,
+   "url": "https://www.twitch.tv/illojuan/clip/SuperManlyKleePunchTrees-UHxjNE_vgWxQEEoe",
+   "created": 1797034038
+  },
+  {
+   "channel": "jasontheween",
+   "title": "guapo retirement",
+   "views": 45,
+   "duration": 44.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/MushyCleanCheddarDerp-Y56rd1XcF3_nmmit",
+   "created": 1797040388
   },
   {
    "channel": "lacy",
    "title": "IT\u2019S CHRISTMAS TIME",
-   "views": 43,
+   "views": 44,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/AgreeableRoughDiamondPipeHype-YeaJw4PV-d21_NcP",
    "created": 1797039000
   },
   {
-   "channel": "kaicenat",
-   "title": "tt",
-   "views": 42,
-   "duration": 7.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/RoundTangentialButterTBTacoRight-aldcIVP7z_dFQgpw",
-   "created": 1797034179
-  },
-  {
-   "channel": "hutchmf",
-   "title": "the tism noise",
-   "views": 42,
-   "duration": 25.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/AttractiveMildWeaselPraiseIt-Fxi-Ip8T0AM-21Cr",
-   "created": 1797013851
-  },
-  {
    "channel": "lacy",
    "title": "MARLOM FRIEDN",
-   "views": 42,
+   "views": 44,
    "duration": 40.0,
    "url": "https://www.twitch.tv/lacy/clip/JazzyBloodyReubenOSkomodo-kSrbEpC3XzNmGkwv",
    "created": 1797038452
   },
   {
    "channel": "jasontheween",
-   "title": "guapo retirement",
-   "views": 42,
-   "duration": 44.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/MushyCleanCheddarDerp-Y56rd1XcF3_nmmit",
-   "created": 1797040388
-  },
-  {
-   "channel": "illojuan",
-   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
-   "views": 41,
-   "duration": 44.0,
-   "url": "https://www.twitch.tv/illojuan/clip/SuperManlyKleePunchTrees-UHxjNE_vgWxQEEoe",
-   "created": 1797034038
-  },
-  {
-   "channel": "kaicenat",
-   "title": "bro thinks he know what they are saying\ud83d\ude2d\u270c\ufe0f",
-   "views": 40,
-   "duration": 27.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AliveEasyFriseeCoolStoryBro-ij9Q9k7XpLZycheE",
-   "created": 1797025014
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "explain this",
-   "views": 40,
-   "duration": 23.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/EnthusiasticOilyFriseeKreygasm-lQevSj1bbc_A1d6N",
-   "created": 1797013772
-  },
-  {
-   "channel": "jasontheween",
-   "title": "\u2026.",
-   "views": 40,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/ObliquePlainRedpandaHotPokket-shWGOvyzFs9mDziC",
-   "created": 1797032919
-  },
-  {
-   "channel": "jasontheween",
    "title": "\ud83d\udd34HOME ALONE\ud83d\udd34REACTS\ud83d\udd34EPICNESS\ud83d\udd34YOU DO NOT WANT TO MISS THIS OMGGG\ud83d\udd34WHAT WILL TODAY ENTAIL?\ud83d\udd34BEST STREAMER HOOPER\ud83d\udd34",
-   "views": 40,
+   "views": 44,
    "duration": 30.0,
    "url": "https://www.twitch.tv/jasontheween/clip/TalentedPleasantSwanTF2John-plepLpHLA7UgeFsL",
    "created": 1797038521
   },
   {
-   "channel": "jasontheween",
-   "title": "Jason reacting to himself",
-   "views": 39,
-   "duration": 16.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/AbrasiveGoodTrollANELE-pxD_Ht6x_UB9mpa1",
-   "created": 1797029073
-  },
-  {
-   "channel": "kaicenat",
-   "title": "theblackskater appearance in captain america civil war x kai marvel movie marathon",
-   "views": 38,
-   "duration": 21.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/RoundInexpensiveCrabsCurseLit-DJl-ciWGcX9G4JVj",
-   "created": 1797037883
+   "channel": "illojuan",
+   "title": "Andre ?",
+   "views": 42,
+   "duration": 5.0,
+   "url": "https://www.twitch.tv/illojuan/clip/DarkSpinelessStrawberryDuDudu-lQ2n9MOWMox3Zihs",
+   "created": 1797020272
   },
   {
    "channel": "joe_bartolozzi",
    "title": "HOOOOOPE",
-   "views": 38,
+   "views": 41,
    "duration": 7.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/ObservantSuspiciousSquirrelPrimeMe-W3Khkn276RLha49H",
    "created": 1797045211
@@ -828,87 +916,71 @@
   {
    "channel": "ishowspeed",
    "title": "Miles Morales puts Biggie Smalls in his place!!! (R.I.P. BIGGIE)",
-   "views": 37,
+   "views": 40,
    "duration": 60.0,
    "url": "https://www.twitch.tv/ishowspeed/clip/IncredulousGorgeousDadHassanChop-Cji5avtJBqeqXzpy",
    "created": 1797032291
   },
   {
-   "channel": "lacy",
-   "title": "IT\u2019S CHRISTMAS TIME",
-   "views": 36,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/lacy/clip/WiseRealDoveBuddhaBar-QCoJc-_xnya-FB9q",
-   "created": 1797039673
+   "channel": "ohnepixel",
+   "title": "KSCERATO is a monster \ud83e\udd2f",
+   "views": 40,
+   "duration": 25.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/CogentSassyTomatoPermaSmug-FjOE_DgyaAvpckPd",
+   "created": 1797082710
   },
   {
    "channel": "jasontheween",
    "title": "1",
-   "views": 36,
+   "views": 40,
    "duration": 60.0,
    "url": "https://www.twitch.tv/jasontheween/clip/MotionlessIcyStinkbugRuleFive-kxvC27tCOERPvGc4",
    "created": 1797027850
   },
   {
-   "channel": "ohnepixel",
-   "title": "rick rolled",
-   "views": 35,
-   "duration": 25.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/SavageInspiringMangoOSsloth-BktmSsgzAYW-T43v",
-   "created": 1797083248
+   "channel": "kaicenat",
+   "title": "KaiCenat did NOT expect this",
+   "views": 39,
+   "duration": 34.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/ImpartialUninterestedKiwiTBTacoRight-wY17wknauFw1OboV",
+   "created": 1797030227
+  },
+  {
+   "channel": "kaicenat",
+   "title": "Kai Deadpool Wolverine Johnny Blaze",
+   "views": 39,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/SnappyOddSparrowYee-uij3CwuRPcEf5g9-",
+   "created": 1797018840
+  },
+  {
+   "channel": "kaicenat",
+   "title": "iron man",
+   "views": 38,
+   "duration": 53.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/ExcitedSnappyTofuNerfBlueBlaster-hRo6ytTCRFkkxYrZ",
+   "created": 1797103538
   },
   {
    "channel": "lacy",
    "title": "Leaked",
-   "views": 35,
+   "views": 38,
    "duration": 49.0,
    "url": "https://www.twitch.tv/lacy/clip/BadPiliableClipsmomGrammarKing-u3lLnHMrllmIPWpR",
    "created": 1797022340
   },
   {
-   "channel": "illojuan",
-   "title": "Andre ?",
-   "views": 35,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/illojuan/clip/DarkSpinelessStrawberryDuDudu-lQ2n9MOWMox3Zihs",
-   "created": 1797020272
-  },
-  {
-   "channel": "clix",
-   "title": "\ud83c\udf84 CLIXMAS DAY 8 \ud83c\udf84 20 MOMS COMPETE FOR $20,000 \ud83c\udf84 TRAINWRECKS DAY \ud83c\udf84 10 PC GIVEAWAY \ud83c\udf84 WISHLISTS \ud83c\udf84 COME NOW",
-   "views": 35,
+   "channel": "stableronaldo",
+   "title": "what outri is this bruh ? \ud83d\ude2d\u270c\ud83c\udffd",
+   "views": 37,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/clix/clip/FrigidEagerPonyDxCat-TSL9StYadAtp3qmT",
-   "created": 1797027858
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "donk bled",
-   "views": 34,
-   "duration": 13.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/HedonisticElegantSnoodNotATK-yX1JeCAQAh8c9tRP",
-   "created": 1797072865
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "ax1le ace",
-   "views": 34,
-   "duration": 40.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/HotSaltyOrcaRitzMitz-7uM7BaNOE9fhihcD",
-   "created": 1797083960
-  },
-  {
-   "channel": "lacy",
-   "title": "run this shit",
-   "views": 34,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/lacy/clip/HorribleFrigidAntelopeCharlieBitMe-6co5OG8_hZtT3YL7",
-   "created": 1797035568
+   "url": "https://www.twitch.tv/stableronaldo/clip/ResourcefulGlutenFreeKuduSaltBae-czt_ZJTVHWEEpGZ8",
+   "created": 1797067995
   },
   {
    "channel": "jasontheween",
    "title": "guapo has a death wish",
-   "views": 34,
+   "views": 37,
    "duration": 60.0,
    "url": "https://www.twitch.tv/jasontheween/clip/FunnyHeadstrongNarwhalRitzMitz-MakpxKsqAajpYGkp",
    "created": 1797041082
@@ -916,159 +988,191 @@
   {
    "channel": "joe_bartolozzi",
    "title": "sus joe",
-   "views": 34,
+   "views": 37,
    "duration": 29.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/CleverFaintMooseUnSane-eCQR7cYI9SUx0p2c",
    "created": 1797033068
   },
   {
-   "channel": "kaicenat",
-   "title": "doom",
-   "views": 33,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SlipperyNimbleGrassBrainSlug-vUy54DuugnnMa9uV",
-   "created": 1797033449
-  },
-  {
    "channel": "lacy",
    "title": "fury loss",
-   "views": 33,
+   "views": 36,
    "duration": 60.0,
    "url": "https://www.twitch.tv/lacy/clip/TawdryClumsyPorcupineBuddhaBar-sEBrsN0dLBJdRvBY",
    "created": 1797043806
   },
   {
-   "channel": "illojuan",
-   "title": "hasta el filo el agua chango",
-   "views": 33,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/illojuan/clip/AgitatedChillyGorillaWutFace-yJ_LmT1KHoaruQms",
-   "created": 1797017505
-  },
-  {
-   "channel": "tfue",
-   "title": "ITS BBNB CLAN",
-   "views": 32,
-   "duration": 6.0,
-   "url": "https://www.twitch.tv/tfue/clip/DarkBlushingRhinocerosTheRinger-l2z9v_janhZpiPT4",
-   "created": 1797050258
-  },
-  {
    "channel": "clix",
    "title": "Clix Goes Crazy on Chat",
-   "views": 32,
+   "views": 36,
    "duration": 10.0,
    "url": "https://www.twitch.tv/clix/clip/KitschySleepyRadishBCouch-TVZrqi9sMw4L-OIm",
    "created": 1797028268
   },
   {
-   "channel": "stableronaldo",
-   "title": "what outri is this bruh ? \ud83d\ude2d\u270c\ud83c\udffd",
-   "views": 31,
+   "channel": "clix",
+   "title": "\ud83c\udf84 CLIXMAS DAY 8 \ud83c\udf84 20 MOMS COMPETE FOR $20,000 \ud83c\udf84 TRAINWRECKS DAY \ud83c\udf84 10 PC GIVEAWAY \ud83c\udf84 WISHLISTS \ud83c\udf84 COME NOW",
+   "views": 36,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/ResourcefulGlutenFreeKuduSaltBae-czt_ZJTVHWEEpGZ8",
-   "created": 1797067995
+   "url": "https://www.twitch.tv/clix/clip/FrigidEagerPonyDxCat-TSL9StYadAtp3qmT",
+   "created": 1797027858
+  },
+  {
+   "channel": "tfue",
+   "title": "ITS BBNB CLAN",
+   "views": 35,
+   "duration": 6.0,
+   "url": "https://www.twitch.tv/tfue/clip/DarkBlushingRhinocerosTheRinger-l2z9v_janhZpiPT4",
+   "created": 1797050258
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "donk bled",
+   "views": 35,
+   "duration": 13.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/HedonisticElegantSnoodNotATK-yX1JeCAQAh8c9tRP",
+   "created": 1797072865
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "HAHAHA",
+   "views": 35,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/WanderingLachrymoseSpiderChefFrank-5MH261DhuTL5h13a",
+   "created": 1797021610
+  },
+  {
+   "channel": "lacy",
+   "title": "run this shit",
+   "views": 35,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/HorribleFrigidAntelopeCharlieBitMe-6co5OG8_hZtT3YL7",
+   "created": 1797035568
   },
   {
    "channel": "tfue",
    "title": "Car Jumping into Plot",
-   "views": 30,
+   "views": 33,
    "duration": 8.0,
    "url": "https://www.twitch.tv/tfue/clip/VastAdventurousDootLeeroyJenkins-9foYrrHQLVaq0nMI",
    "created": 1797056061
   },
   {
    "channel": "kaicenat",
-   "title": "Man boy",
-   "views": 30,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AbnegateBlazingGrasshopperBudStar-DSOwlvPmGgRpraXZ",
-   "created": 1797020982
-  },
-  {
-   "channel": "kaicenat",
-   "title": "Rakai442",
-   "views": 30,
-   "duration": 41.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/TransparentKawaiiPineappleBlargNaut-GGVaMcAUaMV3iFXF",
-   "created": 1797059297
+   "title": "avengers doomsday cast",
+   "views": 33,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/GracefulSmilingKeyboardTheThing-uRWH0QquwvCsVPCj",
+   "created": 1797103290
   },
   {
    "channel": "ohnepixel",
    "title": "one B",
-   "views": 30,
+   "views": 33,
    "duration": 9.0,
    "url": "https://www.twitch.tv/ohnepixel/clip/SoftAttractiveRingItsBoshyTime-qf43thUXTEWLqF0i",
    "created": 1797080898
   },
   {
-   "channel": "ohnepixel",
-   "title": "KSCERATO is a monster \ud83e\udd2f",
-   "views": 30,
-   "duration": 25.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/CogentSassyTomatoPermaSmug-FjOE_DgyaAvpckPd",
-   "created": 1797082710
-  },
-  {
    "channel": "jasontheween",
    "title": "tune up fights",
-   "views": 30,
+   "views": 33,
    "duration": 60.0,
    "url": "https://www.twitch.tv/jasontheween/clip/ExcitedFragileWallabyThunBeast-HndkEvTfi-OgGB72",
    "created": 1797040200
   },
   {
    "channel": "kaicenat",
-   "title": "Kai's top clips",
-   "views": 29,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SpikyOpenDinosaurAllenHuhu-EYA6YJBdgwCAnV6Q",
-   "created": 1797098448
+   "title": "OMG ITS KEVIN FEIGE!!!!!",
+   "views": 32,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/CovertFitCurlewPMSTwin-uUpvmLYf1XaKlTJ5",
+   "created": 1797098996
   },
   {
-   "channel": "ohnepixel",
-   "title": "ph?",
-   "views": 29,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/ResilientSpunkyHerdPJSugar-rqEICV98hQc4Gmti",
-   "created": 1797070232
+   "channel": "joe_bartolozzi",
+   "title": "g",
+   "views": 32,
+   "duration": 37.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/CourageousShortRadishVoteNay-T-HiwSd1JeTlHnp_",
+   "created": 1797040353
   },
   {
    "channel": "lacy",
    "title": "dude..",
-   "views": 29,
+   "views": 31,
    "duration": 32.0,
    "url": "https://www.twitch.tv/lacy/clip/MistySuperChickenTheTarFu-VQsAw-NFCxeYlyqi",
    "created": 1797025421
   },
   {
-   "channel": "stableronaldo",
-   "title": "HAHAHA",
-   "views": 28,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/WanderingLachrymoseSpiderChefFrank-5MH261DhuTL5h13a",
-   "created": 1797021610
-  },
-  {
    "channel": "joe_bartolozzi",
    "title": "joe bart and wojfer XD",
-   "views": 28,
+   "views": 31,
    "duration": 30.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/TawdryRamshackleMelonBigBrother-9b0utIacIpprmVYH",
    "created": 1797037225
   },
   {
-   "channel": "clix",
-   "title": "w train wreck",
-   "views": 28,
+   "channel": "kaicenat",
+   "title": "W",
+   "views": 30,
+   "duration": 48.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/SingleMildBaboonTwitchRPG-oa-8HW2NG54kyD3Y",
+   "created": 1797019093
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "ph?",
+   "views": 30,
+   "duration": 5.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/ResilientSpunkyHerdPJSugar-rqEICV98hQc4Gmti",
+   "created": 1797070232
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "treating lil folks",
+   "views": 30,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/LovelyCourageousLapwingSmoocherZ--lohE13xoNUbVbKu",
-   "created": 1797034801
+   "url": "https://www.twitch.tv/teegrizzley/clip/ShyEncouragingStarPeteZaroll-t3YSEFVxVt7kUfEs",
+   "created": 1797029696
+  },
+  {
+   "channel": "jasontheween",
+   "title": "JasonTheWeen gives a moment of silence for Punch a monkeys death",
+   "views": 30,
+   "duration": 24.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/SoftPunchySkunkCorgiDerp-VytEwrNvTaSU9HWo",
+   "created": 1797024941
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "welcome hardees!",
+   "views": 30,
+   "duration": 17.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TangentialObservantSnoodPermaSmug-gyLwE4j2VHqWhRdp",
+   "created": 1797023692
+  },
+  {
+   "channel": "clix",
+   "title": "pcgiveaway",
+   "views": 30,
+   "duration": 54.0,
+   "url": "https://www.twitch.tv/clix/clip/SuaveCrazyMinkJebaited-mw8YyOqZC0zGp7x5",
+   "created": 1797033104
+  },
+  {
+   "channel": "kaicenat",
+   "title": "?",
+   "views": 29,
+   "duration": 59.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/DignifiedBlushingHedgehogPlanking-EAE0ASMXmYfQr2iZ",
+   "created": 1797026454
   },
   {
    "channel": "ishowspeed",
    "title": "Miles Morales stops a guy from robbing a store and saves the city (DOES A BACKPLIP AT THE END)",
-   "views": 27,
+   "views": 29,
    "duration": 60.0,
    "url": "https://www.twitch.tv/ishowspeed/clip/InquisitivePolishedClintmullinsKappa-oSYtVi3cnYUaO17M",
    "created": 1797032661
@@ -1076,18 +1180,50 @@
   {
    "channel": "lacy",
    "title": "dmm",
-   "views": 27,
+   "views": 29,
    "duration": 60.0,
    "url": "https://www.twitch.tv/lacy/clip/BlazingHeartlessEchidnaSuperVinlin-jJ-26RLFz3E62kv-",
    "created": 1797036707
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "g",
+   "channel": "clix",
+   "title": "w train wreck",
+   "views": 29,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/LovelyCourageousLapwingSmoocherZ--lohE13xoNUbVbKu",
+   "created": 1797034801
+  },
+  {
+   "channel": "jasontheween",
+   "title": "glove",
+   "views": 28,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/ViscousDeadStrawberryThisIsSparta-Vpu8pRsGNU940Gku",
+   "created": 1797033854
+  },
+  {
+   "channel": "tfue",
+   "title": "for once outnumbered",
    "views": 27,
-   "duration": 37.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/CourageousShortRadishVoteNay-T-HiwSd1JeTlHnp_",
-   "created": 1797040353
+   "duration": 24.0,
+   "url": "https://www.twitch.tv/tfue/clip/FriendlyModernSwordDendiFace-IKkioa5P5xS_eC0l",
+   "created": 1797032645
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "\ud83e\udd17",
+   "views": 27,
+   "duration": 10.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/ImportantJollySquirrelSmoocherZ-HogyOETdacNRmj3D",
+   "created": 1797029361
+  },
+  {
+   "channel": "illojuan",
+   "title": "cpi1",
+   "views": 27,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/illojuan/clip/PluckyDistinctMarrowBigBrother-zdb_2trZ7Pmk7xBG",
+   "created": 1797027538
   },
   {
    "channel": "ohnepixel",
@@ -1099,171 +1235,171 @@
   },
   {
    "channel": "jasontheween",
-   "title": "JasonTheWeen gives a moment of silence for Punch a monkeys death",
+   "title": "loveyyyyy",
    "views": 26,
-   "duration": 24.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/SoftPunchySkunkCorgiDerp-VytEwrNvTaSU9HWo",
-   "created": 1797024941
+   "duration": 20.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/IntelligentAntsyPhoneDxAbomb-0Mic2EDlePdS6A-c",
+   "created": 1797035954
   },
   {
-   "channel": "teegrizzley",
-   "title": "treating lil folks",
+   "channel": "kaicenat",
+   "title": "end of the marathon",
    "views": 25,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ShyEncouragingStarPeteZaroll-t3YSEFVxVt7kUfEs",
-   "created": 1797029696
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "welcome hardees!",
-   "views": 25,
-   "duration": 17.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TangentialObservantSnoodPermaSmug-gyLwE4j2VHqWhRdp",
-   "created": 1797023692
-  },
-  {
-   "channel": "illojuan",
-   "title": "cpi1",
-   "views": 25,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/illojuan/clip/PluckyDistinctMarrowBigBrother-zdb_2trZ7Pmk7xBG",
-   "created": 1797027538
-  },
-  {
-   "channel": "tfue",
-   "title": "for once outnumbered",
-   "views": 24,
-   "duration": 24.0,
-   "url": "https://www.twitch.tv/tfue/clip/FriendlyModernSwordDendiFace-IKkioa5P5xS_eC0l",
-   "created": 1797032645
-  },
-  {
-   "channel": "clix",
-   "title": "pcgiveaway",
-   "views": 24,
-   "duration": 54.0,
-   "url": "https://www.twitch.tv/clix/clip/SuaveCrazyMinkJebaited-mw8YyOqZC0zGp7x5",
-   "created": 1797033104
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "geography",
-   "views": 23,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/PreciousArtisticPanSquadGoals-E39tjlOQb5W64kjw",
-   "created": 1797040940
-  },
-  {
-   "channel": "lacy",
-   "title": "krillion",
-   "views": 23,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/lacy/clip/CuteShinyMallardTBTacoLeft-uTYFpckpHjYk91L3",
-   "created": 1797038777
-  },
-  {
-   "channel": "lacy",
-   "title": "lol",
-   "views": 23,
-   "duration": 39.0,
-   "url": "https://www.twitch.tv/lacy/clip/SlipperySleepyEmuNotATK-EFz2W4g2OND1dd9z",
-   "created": 1797043839
-  },
-  {
-   "channel": "jasontheween",
-   "title": "taes in the chat",
-   "views": 23,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/ResoluteInspiringChamoisBuddhaBar--TydTPltZCoB3taE",
-   "created": 1797040625
-  },
-  {
-   "channel": "jasontheween",
-   "title": "jtw qt christmas",
-   "views": 23,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/HonestJoyousAnacondaOSfrog-RcZiJ9QYLk_W7JOP",
-   "created": 1797028471
+   "url": "https://www.twitch.tv/kaicenat/clip/ObservantFancyCourgetteDatSheffy-cdtInlRA7Zo9s0da",
+   "created": 1797033295
+  },
+  {
+   "channel": "kaicenat",
+   "title": "end of the marathon",
+   "views": 25,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/kaicenat/clip/ObservantFancyCourgetteDatSheffy-cdtInlRA7Zo9s0da",
+   "created": 1797033295
   },
   {
    "channel": "hutchmf",
    "title": "when hutch discovers the whole skill tree",
-   "views": 22,
+   "views": 25,
    "duration": 21.0,
    "url": "https://www.twitch.tv/hutchmf/clip/VivaciousSincereSharkPanicBasket-qUac1BFQIOf5lWSw",
    "created": 1797025696
   },
   {
-   "channel": "lacy",
-   "title": "???",
-   "views": 22,
-   "duration": 50.0,
-   "url": "https://www.twitch.tv/lacy/clip/MoralResourcefulRingRiPepperonis-0EZrB1anCl7ILD6g",
-   "created": 1797040306
+   "channel": "stableronaldo",
+   "title": "geography",
+   "views": 25,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/PreciousArtisticPanSquadGoals-E39tjlOQb5W64kjw",
+   "created": 1797040940
   },
   {
-   "channel": "missmikkaa",
-   "title": "\ud83e\udd17",
-   "views": 22,
-   "duration": 10.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/ImportantJollySquirrelSmoocherZ-HogyOETdacNRmj3D",
-   "created": 1797029361
+   "channel": "jasontheween",
+   "title": "jtw qt christmas",
+   "views": 25,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/HonestJoyousAnacondaOSfrog-RcZiJ9QYLk_W7JOP",
+   "created": 1797028471
+  },
+  {
+   "channel": "jasontheween",
+   "title": "taes in the chat",
+   "views": 25,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/ResoluteInspiringChamoisBuddhaBar--TydTPltZCoB3taE",
+   "created": 1797040625
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "h",
+   "views": 25,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/LaconicTacitNuggetsArsonNoSexy-VfKMbubigIRHK8H2",
+   "created": 1797036387
   },
   {
    "channel": "illojuan",
    "title": "Arkane para lesbianas",
-   "views": 22,
+   "views": 25,
    "duration": 27.0,
    "url": "https://www.twitch.tv/illojuan/clip/BraveAttractiveCasettePartyTime-ONrOIzO7jJ2a-szg",
    "created": 1797024674
   },
   {
-   "channel": "kaicenat",
-   "title": "?",
-   "views": 21,
-   "duration": 59.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/DignifiedBlushingHedgehogPlanking-EAE0ASMXmYfQr2iZ",
-   "created": 1797026454
+   "channel": "lacy",
+   "title": "krillion",
+   "views": 24,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/lacy/clip/CuteShinyMallardTBTacoLeft-uTYFpckpHjYk91L3",
+   "created": 1797038777
+  },
+  {
+   "channel": "jasontheween",
+   "title": "cringe",
+   "views": 24,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/UgliestSeductiveGarbagePermaSmug-eMejuvNvi-WwAVrK",
+   "created": 1797027864
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "\ud83e\udef6",
+   "views": 24,
+   "duration": 10.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/ArbitraryDoubtfulCobblerCurseLit-_UoaDS_b4N7G-wvB",
+   "created": 1797026978
+  },
+  {
+   "channel": "clix",
+   "title": "w twitch",
+   "views": 24,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/CreativeTalentedBaconGingerPower-NQrJY7-MZE03kdVu",
+   "created": 1797040686
+  },
+  {
+   "channel": "lacy",
+   "title": "???",
+   "views": 23,
+   "duration": 50.0,
+   "url": "https://www.twitch.tv/lacy/clip/MoralResourcefulRingRiPepperonis-0EZrB1anCl7ILD6g",
+   "created": 1797040306
   },
   {
    "channel": "lacy",
    "title": "bro Bet on SPURS",
-   "views": 21,
+   "views": 22,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/AstutePuzzledIcecreamKappaRoss-0RfPtW0T6Ul7JKXK",
    "created": 1797042542
   },
   {
    "channel": "jasontheween",
-   "title": "loveyyyyy",
-   "views": 21,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/IntelligentAntsyPhoneDxAbomb-0Mic2EDlePdS6A-c",
-   "created": 1797035954
+   "title": "current me",
+   "views": 22,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/PowerfulGrossBasenjiKlappa-DZHo3gE8X1t60oAu",
+   "created": 1797040732
   },
   {
-   "channel": "jasontheween",
-   "title": "glove",
-   "views": 21,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/ViscousDeadStrawberryThisIsSparta-Vpu8pRsGNU940Gku",
-   "created": 1797033854
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "\ud83e\udef6",
-   "views": 21,
-   "duration": 10.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/ArbitraryDoubtfulCobblerCurseLit-_UoaDS_b4N7G-wvB",
-   "created": 1797026978
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "h",
+   "channel": "teegrizzley",
+   "title": "landed it",
    "views": 21,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/LaconicTacitNuggetsArsonNoSexy-VfKMbubigIRHK8H2",
-   "created": 1797036387
+   "url": "https://www.twitch.tv/teegrizzley/clip/PlacidFlaccidCobblerSoonerLater-DjAM6Q1c29Fsvd-w",
+   "created": 1797027029
+  },
+  {
+   "channel": "lacy",
+   "title": "\u2b50 ITS CHRISTMAS TIME \u2b50 BAHAMAS \u2b50 REACTIONS & GAMING \u2b50 DRINKING? \u2b50 GAMBLING? \u2b50 POKER TOURNAMENT TOMORROW \u2b50 COREMAS IN 3 DAYS \u2b50 !CLIPPING",
+   "views": 21,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/PeppyTenderUdonRedCoat-wYnWrli69xMqdVZr",
+   "created": 1797036316
+  },
+  {
+   "channel": "clix",
+   "title": "@fortnite",
+   "views": 21,
+   "duration": 46.0,
+   "url": "https://www.twitch.tv/clix/clip/IntelligentLuckyArmadilloTheRinger-0MdPecwO_6HuP0cg",
+   "created": 1797052901
+  },
+  {
+   "channel": "clix",
+   "title": "\ud83d\ude2d",
+   "views": 21,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/RichBlushingTroutDeIlluminati-aWpSVIEHYwebndC7",
+   "created": 1797028241
+  },
+  {
+   "channel": "tfue",
+   "title": "2",
+   "views": 20,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/tfue/clip/SlipperyShakingPeanutChefFrank-kt2KAczcZaKxsJ4r",
+   "created": 1797033495
   },
   {
    "channel": "ohnepixel",
@@ -1283,112 +1419,40 @@
   },
   {
    "channel": "jasontheween",
-   "title": "cringe",
-   "views": 20,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/UgliestSeductiveGarbagePermaSmug-eMejuvNvi-WwAVrK",
-   "created": 1797027864
-  },
-  {
-   "channel": "jasontheween",
-   "title": "current me",
-   "views": 20,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/PowerfulGrossBasenjiKlappa-DZHo3gE8X1t60oAu",
-   "created": 1797040732
-  },
-  {
-   "channel": "clix",
-   "title": "@fortnite",
-   "views": 20,
-   "duration": 46.0,
-   "url": "https://www.twitch.tv/clix/clip/IntelligentLuckyArmadilloTheRinger-0MdPecwO_6HuP0cg",
-   "created": 1797052901
-  },
-  {
-   "channel": "tfue",
-   "title": "2",
-   "views": 19,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/SlipperyShakingPeanutChefFrank-kt2KAczcZaKxsJ4r",
-   "created": 1797033495
-  },
-  {
-   "channel": "kaicenat",
-   "title": "kai got 13k ppl watching a count down",
-   "views": 19,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/DifficultQuaintSandwichStoneLightning-4Hl-Uf-mklO725NX",
-   "created": 1797054759
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "landed it",
-   "views": 19,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/PlacidFlaccidCobblerSoonerLater-DjAM6Q1c29Fsvd-w",
-   "created": 1797027029
-  },
-  {
-   "channel": "lacy",
-   "title": "\u2b50 ITS CHRISTMAS TIME \u2b50 BAHAMAS \u2b50 REACTIONS & GAMING \u2b50 DRINKING? \u2b50 GAMBLING? \u2b50 POKER TOURNAMENT TOMORROW \u2b50 COREMAS IN 3 DAYS \u2b50 !CLIPPING",
-   "views": 19,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/lacy/clip/PeppyTenderUdonRedCoat-wYnWrli69xMqdVZr",
-   "created": 1797036316
-  },
-  {
-   "channel": "jasontheween",
    "title": "guapo on drugs",
-   "views": 19,
+   "views": 20,
    "duration": 60.0,
    "url": "https://www.twitch.tv/jasontheween/clip/ModernHyperDogRiPepperonis-_mZX5Gmf28WeWB-v",
    "created": 1797044280
   },
   {
    "channel": "jasontheween",
+   "title": "w asmr",
+   "views": 20,
+   "duration": 15.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/CrypticDoubtfulLettuceFunRun-GHMCas06rB2gLAbE",
+   "created": 1797035052
+  },
+  {
+   "channel": "jasontheween",
    "title": "jason angry",
-   "views": 19,
+   "views": 20,
    "duration": 30.0,
    "url": "https://www.twitch.tv/jasontheween/clip/SmallDistinctPeanutDoggo-iBe7XJSceaT_UMzd",
    "created": 1797048022
   },
   {
    "channel": "clix",
-   "title": "\ud83d\ude2d",
-   "views": 19,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/RichBlushingTroutDeIlluminati-aWpSVIEHYwebndC7",
-   "created": 1797028241
-  },
-  {
-   "channel": "clix",
-   "title": "\ud83d\ude2d",
-   "views": 19,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/RichBlushingTroutDeIlluminati-aWpSVIEHYwebndC7",
-   "created": 1797028241
-  },
-  {
-   "channel": "clix",
    "title": "Amazing",
-   "views": 19,
+   "views": 20,
    "duration": 32.0,
    "url": "https://www.twitch.tv/clix/clip/SassyHelplessGuanacoTinyFace-OR_Hm0T7F3-ezvKo",
    "created": 1797067215
   },
   {
-   "channel": "kaicenat",
-   "title": "KaiCenat did NOT expect this",
-   "views": 18,
-   "duration": 34.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/ImpartialUninterestedKiwiTBTacoRight-wY17wknauFw1OboV",
-   "created": 1797030227
-  },
-  {
    "channel": "lacy",
    "title": "wtf is that",
-   "views": 18,
+   "views": 19,
    "duration": 30.0,
    "url": "https://www.twitch.tv/lacy/clip/NurturingCoyDragonfruitYouDontSay-Q70Zwc1tVYAp_j72",
    "created": 1797037421
@@ -1396,10 +1460,58 @@
   {
    "channel": "lacy",
    "title": "Lacy about to lose so much",
-   "views": 18,
+   "views": 19,
    "duration": 20.0,
    "url": "https://www.twitch.tv/lacy/clip/TardySpunkyStarlingCmonBruh-cEmZpyNnlpq0w30i",
    "created": 1797036439
+  },
+  {
+   "channel": "jasontheween",
+   "title": "\ud83d\udd34HOME ALONE\ud83d\udd34REACTS\ud83d\udd34EPICNESS\ud83d\udd34YOU DO NOT WANT TO MISS THIS OMGGG\ud83d\udd34WHAT WILL TODAY ENTAIL?\ud83d\udd34BEST STREAMER HOOPER\ud83d\udd34",
+   "views": 19,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/SparklyWanderingMosquitoWholeWheat-rJZAho_4jdzU5Lgi",
+   "created": 1797036860
+  },
+  {
+   "channel": "jasontheween",
+   "title": "tubi acting",
+   "views": 19,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/SaltyStrangeTardigradePastaThat-ZuYKo1l6g9VlYA1i",
+   "created": 1797033528
+  },
+  {
+   "channel": "illojuan",
+   "title": "Comemelqlo",
+   "views": 19,
+   "duration": 20.0,
+   "url": "https://www.twitch.tv/illojuan/clip/PluckySparklyChickpeaKappaRoss-pdqxXhKTQ3OD65em",
+   "created": 1797049337
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Gentle Monster Event",
+   "views": 18,
+   "duration": 34.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/TawdryStrangeKoalaMikeHogu-YA_VmRAOZDtLIrQ1",
+   "created": 1797019135
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "real rp",
+   "views": 18,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/AdventurousMoistArtichokeNotATK-4BF2qrPM3rY5M49Z",
+   "created": 1797064775
+  },
+  {
+   "channel": "jasontheween",
+   "title": "is this real?",
+   "views": 18,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/AmazingBlitheShallotMrDestructoid-IGWYlFRJQt-3vlyS",
+   "created": 1797032979
   },
   {
    "channel": "jasontheween",
@@ -1411,27 +1523,59 @@
   },
   {
    "channel": "jasontheween",
-   "title": "come f this ah too?",
+   "title": "1",
+   "views": 18,
+   "duration": 40.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/LitigiousWimpyAntelopeSoBayed-332xey4bqqrPPGx8",
+   "created": 1797056936
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "Springing into action",
+   "views": 18,
+   "duration": 37.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TawdryBovineCheddarDoritosChip-gTBje4Il0CTeairT",
+   "created": 1797023568
+  },
+  {
+   "channel": "illojuan",
+   "title": "dd",
+   "views": 18,
+   "duration": 6.0,
+   "url": "https://www.twitch.tv/illojuan/clip/DarlingBrainyManateeSwiftRage--7jMFQyOkacbcnBp",
+   "created": 1797021400
+  },
+  {
+   "channel": "illojuan",
+   "title": "Me kgo en la poia",
+   "views": 18,
+   "duration": 14.0,
+   "url": "https://www.twitch.tv/illojuan/clip/PricklyResilientBaguetteRlyTho-JkXqQyxuqceAJZ4q",
+   "created": 1797061595
+  },
+  {
+   "channel": "clix",
+   "title": "3",
+   "views": 18,
+   "duration": 48.0,
+   "url": "https://www.twitch.tv/clix/clip/SpikyShinyScorpionSSSsss-6IyuG040bhY3l39Q",
+   "created": 1797027904
+  },
+  {
+   "channel": "clix",
+   "title": "ARCALOOT",
    "views": 18,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/ArborealLachrymoseGrasshopperCmonBruh-HfZEOr1DVRbIzY2M",
-   "created": 1797013478
+   "url": "https://www.twitch.tv/clix/clip/CogentSaltyPonyArsonNoSexy-THot_T_cvwl_m87J",
+   "created": 1797037222
   },
   {
-   "channel": "jasontheween",
-   "title": "w asmr",
-   "views": 18,
-   "duration": 15.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/CrypticDoubtfulLettuceFunRun-GHMCas06rB2gLAbE",
-   "created": 1797035052
-  },
-  {
-   "channel": "kaicenat",
-   "title": "W",
+   "channel": "ishowspeed",
+   "title": "tg",
    "views": 17,
-   "duration": 48.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SingleMildBaboonTwitchRPG-oa-8HW2NG54kyD3Y",
-   "created": 1797019093
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/ObeseProductiveSharkHassaanChop-Um1YmOa5Qsf0iMLr",
+   "created": 1797018483
   },
   {
    "channel": "ohnepixel",
@@ -1442,105 +1586,17 @@
    "created": 1797077643
   },
   {
-   "channel": "jasontheween",
-   "title": "is this real?",
-   "views": 17,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/AmazingBlitheShallotMrDestructoid-IGWYlFRJQt-3vlyS",
-   "created": 1797032979
-  },
-  {
-   "channel": "jasontheween",
-   "title": "1",
-   "views": 17,
-   "duration": 40.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/LitigiousWimpyAntelopeSoBayed-332xey4bqqrPPGx8",
-   "created": 1797056936
-  },
-  {
-   "channel": "jasontheween",
-   "title": "tubi acting",
-   "views": 17,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/SaltyStrangeTardigradePastaThat-ZuYKo1l6g9VlYA1i",
-   "created": 1797033528
-  },
-  {
-   "channel": "jasontheween",
-   "title": "\ud83d\udd34HOME ALONE\ud83d\udd34REACTS\ud83d\udd34EPICNESS\ud83d\udd34YOU DO NOT WANT TO MISS THIS OMGGG\ud83d\udd34WHAT WILL TODAY ENTAIL?\ud83d\udd34BEST STREAMER HOOPER\ud83d\udd34",
-   "views": 17,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/SparklyWanderingMosquitoWholeWheat-rJZAho_4jdzU5Lgi",
-   "created": 1797036860
-  },
-  {
    "channel": "joe_bartolozzi",
-   "title": "Springing into action",
-   "views": 17,
-   "duration": 37.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TawdryBovineCheddarDoritosChip-gTBje4Il0CTeairT",
-   "created": 1797023568
-  },
-  {
-   "channel": "illojuan",
-   "title": "Comemelqlo",
-   "views": 17,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/illojuan/clip/PluckySparklyChickpeaKappaRoss-pdqxXhKTQ3OD65em",
-   "created": 1797049337
-  },
-  {
-   "channel": "illojuan",
-   "title": "dd",
-   "views": 17,
-   "duration": 6.0,
-   "url": "https://www.twitch.tv/illojuan/clip/DarlingBrainyManateeSwiftRage--7jMFQyOkacbcnBp",
-   "created": 1797021400
-  },
-  {
-   "channel": "clix",
-   "title": "ARCALOOT",
+   "title": "poopy",
    "views": 17,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/clix/clip/CogentSaltyPonyArsonNoSexy-THot_T_cvwl_m87J",
-   "created": 1797037222
-  },
-  {
-   "channel": "kaicenat",
-   "title": "end of the marathon",
-   "views": 16,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/ObservantFancyCourgetteDatSheffy-cdtInlRA7Zo9s0da",
-   "created": 1797033295
-  },
-  {
-   "channel": "kaicenat",
-   "title": "?",
-   "views": 16,
-   "duration": 49.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AdorableRamshackleEggOMGScoots-EOZ9abWMOKu_4CRk",
-   "created": 1797032879
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "Gentle Monster Event",
-   "views": 16,
-   "duration": 34.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/TawdryStrangeKoalaMikeHogu-YA_VmRAOZDtLIrQ1",
-   "created": 1797019135
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "real rp",
-   "views": 16,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/AdventurousMoistArtichokeNotATK-4BF2qrPM3rY5M49Z",
-   "created": 1797064775
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/CoyClearFlyTwitchRaid-Y_ybKdoqAXrEkzwc",
+   "created": 1797042339
   },
   {
    "channel": "joe_bartolozzi",
    "title": "\ud83c\udf84\ud83c\udf84\ud83c\udf84REACT DAY FRIDAY JOIN JOIN JOIN \ud83c\udf84\ud83c\udf84\ud83c\udf84",
-   "views": 16,
+   "views": 17,
    "duration": 30.0,
    "url": "https://www.twitch.tv/joe_bartolozzi/clip/AliveKindWheelYouWHY-8Ec8t4_OgnWc9BDj",
    "created": 1797024992
@@ -1548,50 +1604,66 @@
   {
    "channel": "illojuan",
    "title": "NOCHE DE GALA \ud83d\udc8e LA PROYECTADA DEL A\u00d1O \ud83c\udfc6 - The Game Awards 2026 ft. Mangel",
-   "views": 16,
+   "views": 17,
    "duration": 30.0,
    "url": "https://www.twitch.tv/illojuan/clip/SteamyNastyKeyboardAMPEnergyCherry-mArIXhJiVh9dStWE",
    "created": 1797033478
   },
   {
-   "channel": "illojuan",
-   "title": "Me kgo en la poia",
-   "views": 16,
-   "duration": 14.0,
-   "url": "https://www.twitch.tv/illojuan/clip/PricklyResilientBaguetteRlyTho-JkXqQyxuqceAJZ4q",
-   "created": 1797061595
-  },
-  {
-   "channel": "clix",
-   "title": "3",
-   "views": 16,
-   "duration": 48.0,
-   "url": "https://www.twitch.tv/clix/clip/SpikyShinyScorpionSSSsss-6IyuG040bhY3l39Q",
-   "created": 1797027904
-  },
-  {
    "channel": "clix",
    "title": "clixclips",
-   "views": 16,
+   "views": 17,
    "duration": 23.0,
    "url": "https://www.twitch.tv/clix/clip/BadTransparentWrenPartyTime-ZWUIheNE3OXxTA0I",
    "created": 1797020322
   },
   {
-   "channel": "kaicenat",
-   "title": "Kai Deadpool Wolverine Johnny Blaze",
-   "views": 15,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SnappyOddSparrowYee-uij3CwuRPcEf5g9-",
-   "created": 1797018840
+   "channel": "tfue",
+   "title": "WOOOOOOOOOW",
+   "views": 16,
+   "duration": 10.0,
+   "url": "https://www.twitch.tv/tfue/clip/SmallEnergeticCoyoteShadyLulu-DQ-vaW02uvBqqvZ_",
+   "created": 1797029822
   },
   {
    "channel": "ohnepixel",
    "title": "???",
-   "views": 15,
+   "views": 16,
    "duration": 17.0,
    "url": "https://www.twitch.tv/ohnepixel/clip/NaiveTransparentEyeballKappa-prxz2FTGLKH4y2kp",
    "created": 1797083660
+  },
+  {
+   "channel": "jasontheween",
+   "title": "\ud83d\udd34HOME ALONE\ud83d\udd34REACTS\ud83d\udd34EPICNESS\ud83d\udd34YOU DO NOT WANT TO MISS THIS OMGGG\ud83d\udd34WHAT WILL TODAY ENTAIL?\ud83d\udd34BEST STREAMER HOOPER\ud83d\udd34",
+   "views": 16,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/EndearingInquisitiveDolphinHeyGirl-ETx4Ze4UAX2pNcTg",
+   "created": 1797037446
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "OMGGG",
+   "views": 16,
+   "duration": 11.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/DeafRepleteSlothBudBlast-fX1EQabpRI8o3s0v",
+   "created": 1797030436
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "ron?",
+   "views": 16,
+   "duration": 11.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/InnocentRichLlamaPrimeMe-F3arzLU2FfA-0_m_",
+   "created": 1797032659
+  },
+  {
+   "channel": "clix",
+   "title": "WW Train Wrecks",
+   "views": 16,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/SaltyDeadHamSquadGoals-yzFgpnoXS9y9U5LF",
+   "created": 1797038532
   },
   {
    "channel": "ohnepixel",
@@ -1611,35 +1683,27 @@
   },
   {
    "channel": "jasontheween",
+   "title": "\ud83d\ude02",
+   "views": 15,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/jasontheween/clip/CulturedNiceTrayJKanStyle-ghX1-sOypzSN_22R",
+   "created": 1797029048
+  },
+  {
+   "channel": "jasontheween",
    "title": "\ud83d\udd34HOME ALONE\ud83d\udd34REACTS\ud83d\udd34EPICNESS\ud83d\udd34YOU DO NOT WANT TO MISS THIS OMGGG\ud83d\udd34WHAT WILL TODAY ENTAIL?\ud83d\udd34BEST STREAMER HOOPER\ud83d\udd34",
    "views": 15,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/EndearingInquisitiveDolphinHeyGirl-ETx4Ze4UAX2pNcTg",
-   "created": 1797037446
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "poopy",
-   "views": 15,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/CoyClearFlyTwitchRaid-Y_ybKdoqAXrEkzwc",
-   "created": 1797042339
-  },
-  {
-   "channel": "illojuan",
-   "title": "lamine",
-   "views": 15,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/illojuan/clip/EmpathicAliveGrasshopperOpieOP-RLeVJ5AbSlS1dj1V",
-   "created": 1797017257
+   "url": "https://www.twitch.tv/jasontheween/clip/SourTolerantStinkbugAMPTropPunch-0F5szFXR0csSvHf0",
+   "created": 1797035970
   },
   {
    "channel": "clix",
-   "title": "WW Train Wrecks",
+   "title": "train",
    "views": 15,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/SaltyDeadHamSquadGoals-yzFgpnoXS9y9U5LF",
-   "created": 1797038532
+   "url": "https://www.twitch.tv/clix/clip/CrowdedClearShrewPanicVis-XRs9_Q4mS-AVER1B",
+   "created": 1797029688
   },
   {
    "channel": "nickmercs",
@@ -1650,12 +1714,20 @@
    "created": 1797021041
   },
   {
-   "channel": "kaicenat",
-   "title": "Kai Cenat's Top Clips of 2026",
+   "channel": "tfue",
+   "title": "a",
    "views": 14,
-   "duration": 37.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/TastyPrettiestAmazonCharlietheUnicorn-g4y3PnMIYpMmD5NJ",
-   "created": 1797098502
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/tfue/clip/EsteemedSarcasticNoodleNerfBlueBlaster-X7KttmpT24UILnbG",
+   "created": 1797032406
+  },
+  {
+   "channel": "hutchmf",
+   "title": "Run",
+   "views": 14,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/ImpartialNeighborlyLyrebirdTooSpicy-OikDM08bP3Gr6lEM",
+   "created": 1797022077
   },
   {
    "channel": "ohnepixel",
@@ -1666,28 +1738,52 @@
    "created": 1797084482
   },
   {
-   "channel": "stableronaldo",
-   "title": "WOW WOW WOW #fortnite #stableronaldo",
+   "channel": "lacy",
+   "title": "lacy acing krillion",
    "views": 14,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/BumblingShortPonyDendiFace-jeAPEllJntrO5O0T",
-   "created": 1797017580
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/lacy/clip/ObservantColdbloodedVanillaDerp-kETlH95qhgX1PgE-",
+   "created": 1797031797
   },
   {
-   "channel": "jasontheween",
-   "title": "oyster",
+   "channel": "lacy",
+   "title": "bro loose 5K",
+   "views": 14,
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/lacy/clip/RenownedElegantDunlinRlyTho-k9EXz6WIw4p4rWtx",
+   "created": 1797043376
+  },
+  {
+   "channel": "lacy",
+   "title": "jw",
    "views": 14,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/jasontheween/clip/EnthusiasticCautiousCheddarBabyRage-_k_bxMxh8Y0q8RT_",
-   "created": 1797033963
+   "url": "https://www.twitch.tv/lacy/clip/DelightfulDependableMooseRiPepperonis-cRIEAys8ShDjwF4z",
+   "created": 1797039012
+  },
+  {
+   "channel": "lacy",
+   "title": "his first ever 1 and a krillion",
+   "views": 14,
+   "duration": 24.0,
+   "url": "https://www.twitch.tv/lacy/clip/FastAgreeableDotterelKappaRoss-tJo8uOS7IqETYAJj",
+   "created": 1797034287
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "ron?",
+   "title": "Joe bart on group",
    "views": 14,
-   "duration": 11.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/InnocentRichLlamaPrimeMe-F3arzLU2FfA-0_m_",
-   "created": 1797032659
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/WanderingExpensiveWoodpeckerAMPEnergy-YNCDA62522qV_BGw",
+   "created": 1797032921
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "when joe has to talk about basketball\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83e\udd23",
+   "views": 14,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/BlazingAlluringJackalM4xHeh-vAFuS631jTl4pTB_",
+   "created": 1797021493
   },
   {
    "channel": "illojuan",
@@ -1699,43 +1795,19 @@
   },
   {
    "channel": "clix",
-   "title": "train",
+   "title": ".",
    "views": 14,
+   "duration": 41.0,
+   "url": "https://www.twitch.tv/clix/clip/ProductiveNiceGoldfishTF2John-A7yFTcV6KIcstEzP",
+   "created": 1797027557
+  },
+  {
+   "channel": "syndicate",
+   "title": "GTA 6",
+   "views": 13,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/CrowdedClearShrewPanicVis-XRs9_Q4mS-AVER1B",
-   "created": 1797029688
-  },
-  {
-   "channel": "tfue",
-   "title": "WOOOOOOOOOW",
-   "views": 13,
-   "duration": 10.0,
-   "url": "https://www.twitch.tv/tfue/clip/SmallEnergeticCoyoteShadyLulu-DQ-vaW02uvBqqvZ_",
-   "created": 1797029822
-  },
-  {
-   "channel": "kaicenat",
-   "title": "avengers gonna be in kai\u2019s stream",
-   "views": 13,
-   "duration": 26.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/FilthyFragileMuleStinkyCheese-uBPZrXU8bhtHzLhi",
-   "created": 1797096741
-  },
-  {
-   "channel": "kaicenat",
-   "title": "kai is getting roasted by his own chat",
-   "views": 13,
-   "duration": 32.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/EnchantingAnimatedCoyoteTooSpicy-gnX9e9v22Yy8oqEM",
-   "created": 1797096553
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "tg",
-   "views": 13,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/ObeseProductiveSharkHassaanChop-Um1YmOa5Qsf0iMLr",
-   "created": 1797018483
+   "url": "https://www.twitch.tv/syndicate/clip/ShinyCalmJayBleedPurple-5H3wYQO9vWqZ5160",
+   "created": 1797044890
   },
   {
    "channel": "ohnepixel",
@@ -1746,84 +1818,84 @@
    "created": 1797082179
   },
   {
-   "channel": "lacy",
-   "title": "his first ever 1 and a krillion",
+   "channel": "joe_bartolozzi",
+   "title": "what is that look shes giving\ud83d\ude2d",
    "views": 13,
-   "duration": 24.0,
-   "url": "https://www.twitch.tv/lacy/clip/FastAgreeableDotterelKappaRoss-tJo8uOS7IqETYAJj",
-   "created": 1797034287
-  },
-  {
-   "channel": "lacy",
-   "title": "bro loose 5K",
-   "views": 13,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/lacy/clip/RenownedElegantDunlinRlyTho-k9EXz6WIw4p4rWtx",
-   "created": 1797043376
-  },
-  {
-   "channel": "lacy",
-   "title": "jw",
-   "views": 13,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/lacy/clip/DelightfulDependableMooseRiPepperonis-cRIEAys8ShDjwF4z",
-   "created": 1797039012
-  },
-  {
-   "channel": "lacy",
-   "title": "sob",
-   "views": 13,
-   "duration": 22.0,
-   "url": "https://www.twitch.tv/lacy/clip/ExquisiteObliqueCoyoteSquadGoals-oaCcRmymJ4qJdjrG",
-   "created": 1797017036
-  },
-  {
-   "channel": "lacy",
-   "title": "lacy acing krillion",
-   "views": 13,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/lacy/clip/ObservantColdbloodedVanillaDerp-kETlH95qhgX1PgE-",
-   "created": 1797031797
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "tiny flute \ud83e\uddd0",
-   "views": 13,
-   "duration": 41.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/QuaintRoundCiderHotPokket-m54fWZgWEXBAEFcY",
-   "created": 1797013680
+   "duration": 16.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/HelpfulBelovedAubergineHeyGirl-HZhD4uhEWS9C7mPS",
+   "created": 1797023711
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "OMGGG",
+   "title": "fortnight",
    "views": 13,
-   "duration": 11.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/DeafRepleteSlothBudBlast-fX1EQabpRI8o3s0v",
-   "created": 1797030436
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EncouragingVenomousDinosaurKappaPride-RBAb3drVGdK_18_W",
+   "created": 1797025163
   },
   {
-   "channel": "clix",
-   "title": ".",
+   "channel": "joe_bartolozzi",
+   "title": "stablejoe",
    "views": 13,
-   "duration": 41.0,
-   "url": "https://www.twitch.tv/clix/clip/ProductiveNiceGoldfishTF2John-A7yFTcV6KIcstEzP",
-   "created": 1797027557
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/AlertSuccessfulWeaselOMGScoots-ZBFmV6TLpDDfXml-",
+   "created": 1797037045
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "seems like a pretty cool youtuber",
+   "views": 13,
+   "duration": 19.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/SavageAmazonianSnailYee-WbEqGQm436fzH6E4",
+   "created": 1797025195
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "a jar",
+   "views": 13,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/ClearScrumptiousUdonPicoMause-0zs2J4P_EjN2cPj1",
+   "created": 1797027674
   },
   {
    "channel": "tfue",
-   "title": "a",
+   "title": "zachmazers nade was goated!!",
    "views": 12,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/tfue/clip/EsteemedSarcasticNoodleNerfBlueBlaster-X7KttmpT24UILnbG",
-   "created": 1797032406
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/tfue/clip/StylishRefinedTortoiseFunRun-dAslAUt7OF3VSEy2",
+   "created": 1797046235
+  },
+  {
+   "channel": "tfue",
+   "title": "Hard r",
+   "views": 12,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/tfue/clip/VictoriousBrightCurlewCurseLit-xLtM99TjBr3Q8Dev",
+   "created": 1797035576
+  },
+  {
+   "channel": "hutchmf",
+   "title": "Nothing can go wrong!",
+   "views": 12,
+   "duration": 21.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/EndearingShinyCrabCorgiDerp-DLeHXwww5K3uu39U",
+   "created": 1797095526
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "why",
+   "views": 12,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/DullColorfulSrirachaDeIlluminati-TBRvp1w8rxKQQD07",
+   "created": 1797018808
   },
   {
    "channel": "ohnepixel",
-   "title": "boaster?",
+   "title": "wtf",
    "views": 12,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/PrettiestAdorableMuleTBTacoRight-V86S084ajz5iBcll",
-   "created": 1797072156
+   "duration": 23.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/SneakyLongTubersBudBlast-HHaHntxhz2CA-3a8",
+   "created": 1797082413
   },
   {
    "channel": "ohnepixel",
@@ -1834,20 +1906,12 @@
    "created": 1797066614
   },
   {
-   "channel": "lacy",
-   "title": "llll",
+   "channel": "ohnepixel",
+   "title": "boaster?",
    "views": 12,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/lacy/clip/AggressivePeacefulGrassShadyLulu-VPZq_6RvjS3I6cn7",
-   "created": 1797043312
-  },
-  {
-   "channel": "lacy",
-   "title": "nnn",
-   "views": 12,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/lacy/clip/WiseDarlingQuailDancingBaby-CIjGRAT7RCK7Gyx1",
-   "created": 1797034683
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/PrettiestAdorableMuleTBTacoRight-V86S084ajz5iBcll",
+   "created": 1797072156
   },
   {
    "channel": "lacy",
@@ -1859,14 +1923,6 @@
   },
   {
    "channel": "lacy",
-   "title": "sob",
-   "views": 12,
-   "duration": 33.0,
-   "url": "https://www.twitch.tv/lacy/clip/StrangeGrotesqueKiwiDogFace-kineIX48jCOxA2nP",
-   "created": 1797017920
-  },
-  {
-   "channel": "lacy",
    "title": "sl",
    "views": 12,
    "duration": 30.0,
@@ -1874,36 +1930,60 @@
    "created": 1797043229
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "stablejoe",
+   "channel": "lacy",
+   "title": "nnn",
    "views": 12,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/AlertSuccessfulWeaselOMGScoots-ZBFmV6TLpDDfXml-",
-   "created": 1797037045
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/lacy/clip/WiseDarlingQuailDancingBaby-CIjGRAT7RCK7Gyx1",
+   "created": 1797034683
+  },
+  {
+   "channel": "lacy",
+   "title": "llll",
+   "views": 12,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/lacy/clip/AggressivePeacefulGrassShadyLulu-VPZq_6RvjS3I6cn7",
+   "created": 1797043312
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "what is that look shes giving\ud83d\ude2d",
+   "title": "\ud83c\udf84\ud83c\udf84\ud83c\udf84REACT DAY FRIDAY JOIN JOIN JOIN \ud83c\udf84\ud83c\udf84\ud83c\udf84",
    "views": 12,
-   "duration": 16.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/HelpfulBelovedAubergineHeyGirl-HZhD4uhEWS9C7mPS",
-   "created": 1797023711
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EntertainingCovertFlamingoAMPTropPunch-Mly2MiLG_oWjrMU8",
+   "created": 1797034739
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "seems like a pretty cool youtuber",
-   "views": 12,
-   "duration": 19.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/SavageAmazonianSnailYee-WbEqGQm436fzH6E4",
-   "created": 1797025195
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "Joe bart on group",
+   "title": "ocean man LMAO",
    "views": 12,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/WanderingExpensiveWoodpeckerAMPEnergy-YNCDA62522qV_BGw",
-   "created": 1797032921
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/PlausibleBumblingRingUWot-6SuNpt5Uvo9Ms5Fd",
+   "created": 1797065185
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "well f me sideways",
+   "views": 12,
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/ThirstyBovineCucumberFreakinStinkin-i71Fgmdmf0b_Mi9x",
+   "created": 1797023727
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "Joey",
+   "views": 12,
+   "duration": 31.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/PreciousPricklyHumanCoolStoryBro-0qyQ8Hzi1StMVU6w",
+   "created": 1797032847
+  },
+  {
+   "channel": "illojuan",
+   "title": "ANOTOP AT",
+   "views": 12,
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/illojuan/clip/RelievedBlueGarlicDoritosChip-dYzWaTXiDhzKdGH1",
+   "created": 1797022324
   },
   {
    "channel": "illojuan",
@@ -1915,35 +1995,35 @@
   },
   {
    "channel": "illojuan",
-   "title": "ANOTOP AT",
+   "title": "Susto de Andr\u00e9s JAJJA",
    "views": 12,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/illojuan/clip/RelievedBlueGarlicDoritosChip-dYzWaTXiDhzKdGH1",
-   "created": 1797022324
+   "duration": 21.0,
+   "url": "https://www.twitch.tv/illojuan/clip/StylishSpikyClipsmomSquadGoals-k8cCKwJzYiNXZJsj",
+   "created": 1797083115
   },
   {
-   "channel": "tfue",
-   "title": "Hard r",
-   "views": 11,
+   "channel": "clix",
+   "title": "\ud83c\udf84 CLIXMAS DAY 8 \ud83c\udf84 20 MOMS COMPETE FOR $20,000 \ud83c\udf84 TRAINWRECKS DAY \ud83c\udf84 10 PC GIVEAWAY \ud83c\udf84 WISHLISTS \ud83c\udf84 COME NOW",
+   "views": 12,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/VictoriousBrightCurlewCurseLit-xLtM99TjBr3Q8Dev",
-   "created": 1797035576
+   "url": "https://www.twitch.tv/clix/clip/AgileCarelessLardOSsloth-zAtxKJYsCaUbTumC",
+   "created": 1797027462
   },
   {
-   "channel": "kaicenat",
-   "title": "Kai's top clips",
-   "views": 11,
-   "duration": 16.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/KathishCautiousFungusBudStar-4xYXg0me5VXmJO1E",
-   "created": 1797098700
+   "channel": "clix",
+   "title": "condition where you can't gain muscle",
+   "views": 12,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/ConsiderateKathishRaisinOSkomodo-Oixdnj92i9SeeBog",
+   "created": 1797040206
   },
   {
-   "channel": "kaicenat",
-   "title": "r",
-   "views": 11,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/RespectfulOddLemurPastaThat-1j4IDzZPxNg-VxGA",
-   "created": 1797022792
+   "channel": "timthetatman",
+   "title": "LEROY",
+   "views": 12,
+   "duration": 31.0,
+   "url": "https://www.twitch.tv/timthetatman/clip/EnjoyableSucculentAlpacaTwitchRPG-zVFpc0pB5Y-hGJFu",
+   "created": 1797031680
   },
   {
    "channel": "ohnepixel",
@@ -1962,60 +2042,52 @@
    "created": 1797021946
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "fortnight",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 11,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EncouragingVenomousDinosaurKappaPride-RBAb3drVGdK_18_W",
-   "created": 1797025163
+   "url": "https://www.twitch.tv/teegrizzley/clip/SillyDrabPeafowlStoneLightning-3cXnMDlbcIHKZs6c",
+   "created": 1797032575
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "ocean man LMAO",
-   "views": 11,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/PlausibleBumblingRingUWot-6SuNpt5Uvo9Ms5Fd",
-   "created": 1797065185
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "Joey",
-   "views": 11,
-   "duration": 31.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/PreciousPricklyHumanCoolStoryBro-0qyQ8Hzi1StMVU6w",
-   "created": 1797032847
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "well f me sideways",
-   "views": 11,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/ThirstyBovineCucumberFreakinStinkin-i71Fgmdmf0b_Mi9x",
-   "created": 1797023727
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "when joe has to talk about basketball\ud83d\udc80\ud83d\udc80\ud83d\udc80\ud83e\udd23",
-   "views": 11,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/BlazingAlluringJackalM4xHeh-vAFuS631jTl4pTB_",
-   "created": 1797021493
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "a jar",
+   "channel": "teegrizzley",
+   "title": "love",
    "views": 11,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/ClearScrumptiousUdonPicoMause-0zs2J4P_EjN2cPj1",
-   "created": 1797027674
+   "url": "https://www.twitch.tv/teegrizzley/clip/EnjoyableRealKangarooSwiftRage-VUttt2lSlxk4vApv",
+   "created": 1797064560
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "pat",
+   "views": 11,
+   "duration": 15.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/SpinelessHeartlessHamYee-QVC7pjUPqFO4EwkC",
+   "created": 1797029680
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "sippy cup",
+   "views": 11,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/YummyHeartlessOrangeLeeroyJenkins-Xa0L2aAzhs4t9opq",
+   "created": 1797022103
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "mouse",
+   "views": 11,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/AbstruseModernTildeLeeroyJenkins-D9a4F2ezST2NAMOH",
+   "created": 1797021987
   },
   {
    "channel": "illojuan",
-   "title": "Susto de Andr\u00e9s JAJJA",
+   "title": "como",
    "views": 11,
-   "duration": 21.0,
-   "url": "https://www.twitch.tv/illojuan/clip/StylishSpikyClipsmomSquadGoals-k8cCKwJzYiNXZJsj",
-   "created": 1797083115
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/illojuan/clip/SingleThankfulCaribouPunchTrees-TzdSYzgfDvr1Tlyp",
+   "created": 1797090550
   },
   {
    "channel": "illojuan",
@@ -2027,27 +2099,11 @@
   },
   {
    "channel": "clix",
-   "title": "d wade",
-   "views": 11,
-   "duration": 27.0,
-   "url": "https://www.twitch.tv/clix/clip/FlirtyAmazingEggCoolStoryBob-wkDEFdVWWgSUK5oV",
-   "created": 1797035077
-  },
-  {
-   "channel": "clix",
-   "title": "\ud83c\udf84 CLIXMAS DAY 8 \ud83c\udf84 20 MOMS COMPETE FOR $20,000 \ud83c\udf84 TRAINWRECKS DAY \ud83c\udf84 10 PC GIVEAWAY \ud83c\udf84 WISHLISTS \ud83c\udf84 COME NOW",
-   "views": 11,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/clix/clip/AgileCarelessLardOSsloth-zAtxKJYsCaUbTumC",
-   "created": 1797027462
-  },
-  {
-   "channel": "clix",
-   "title": "condition where you can't gain muscle",
+   "title": "geeg",
    "views": 11,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/ConsiderateKathishRaisinOSkomodo-Oixdnj92i9SeeBog",
-   "created": 1797040206
+   "url": "https://www.twitch.tv/clix/clip/SpicyTenuousBulgogiFloof-yr1xnKmBVE_ChY-z",
+   "created": 1797038235
   },
   {
    "channel": "clix",
@@ -2059,99 +2115,19 @@
   },
   {
    "channel": "clix",
-   "title": "geeg",
+   "title": "d wade",
    "views": 11,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/SpicyTenuousBulgogiFloof-yr1xnKmBVE_ChY-z",
-   "created": 1797038235
-  },
-  {
-   "channel": "timthetatman",
-   "title": "LEROY",
-   "views": 11,
-   "duration": 31.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/EnjoyableSucculentAlpacaTwitchRPG-zVFpc0pB5Y-hGJFu",
-   "created": 1797031680
-  },
-  {
-   "channel": "tfue",
-   "title": "hck",
-   "views": 10,
-   "duration": 14.0,
-   "url": "https://www.twitch.tv/tfue/clip/EvilTiredMeatloafLeeroyJenkins-w-5UNC63u7weoP25",
-   "created": 1797014517
-  },
-  {
-   "channel": "tfue",
-   "title": "zachmazers nade was goated!!",
-   "views": 10,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/StylishRefinedTortoiseFunRun-dAslAUt7OF3VSEy2",
-   "created": 1797046235
-  },
-  {
-   "channel": "kaicenat",
-   "title": "ok",
-   "views": 10,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/GlamorousCaringCasetteDerp-MnJzeEaESyEh3UgL",
-   "created": 1797033867
-  },
-  {
-   "channel": "kaicenat",
-   "title": "\u0445\u0430\u0439",
-   "views": 10,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/StupidGentlePeachLeeroyJenkins-mr66LVU5sgBpIaBU",
-   "created": 1797059376
-  },
-  {
-   "channel": "hutchmf",
-   "title": "Run",
-   "views": 10,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/ImpartialNeighborlyLyrebirdTooSpicy-OikDM08bP3Gr6lEM",
-   "created": 1797022077
-  },
-  {
-   "channel": "hutchmf",
-   "title": "\ud83e\udd96 FLAB-O-SAURUS REX FRIDAY \ud83e\udd96 | TOO HUNGRY TO LIVE, TOO FAT TO DIE",
-   "views": 10,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/FrailHumbleWalrusSwiftRage-lSDz-JhkaP6I255W",
-   "created": 1797013272
-  },
-  {
-   "channel": "hutchmf",
-   "title": "Nothing can go wrong!",
-   "views": 10,
-   "duration": 21.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/EndearingShinyCrabCorgiDerp-DLeHXwww5K3uu39U",
-   "created": 1797095526
-  },
-  {
-   "channel": "syndicate",
-   "title": "GTA 6",
-   "views": 10,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/syndicate/clip/ShinyCalmJayBleedPurple-5H3wYQO9vWqZ5160",
-   "created": 1797044890
+   "duration": 27.0,
+   "url": "https://www.twitch.tv/clix/clip/FlirtyAmazingEggCoolStoryBob-wkDEFdVWWgSUK5oV",
+   "created": 1797035077
   },
   {
    "channel": "ishowspeed",
-   "title": "why",
+   "title": "no way bro",
    "views": 10,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/DullColorfulSrirachaDeIlluminati-TBRvp1w8rxKQQD07",
-   "created": 1797018808
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "\u2620\ufe0f",
-   "views": 10,
-   "duration": 48.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/EagerTameScorpionChocolateRain-temj3k1j5ZqRSHT7",
-   "created": 1797016434
+   "url": "https://www.twitch.tv/ishowspeed/clip/PatientDeadHyenaHumbleLife-bRr5w_bnfHonENGO",
+   "created": 1797099040
   },
   {
    "channel": "stableronaldo",
@@ -2162,20 +2138,36 @@
    "created": 1797040190
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "\ud83c\udf84\ud83c\udf84\ud83c\udf84REACT DAY FRIDAY JOIN JOIN JOIN \ud83c\udf84\ud83c\udf84\ud83c\udf84",
+   "channel": "teegrizzley",
+   "title": "whats wrong wit em",
    "views": 10,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EntertainingCovertFlamingoAMPTropPunch-Mly2MiLG_oWjrMU8",
-   "created": 1797034739
+   "url": "https://www.twitch.tv/teegrizzley/clip/SparklingDiligentLlamaUWot-_jIKNXcv8Bea81hA",
+   "created": 1797046845
+  },
+  {
+   "channel": "lacy",
+   "title": "fdfdf",
+   "views": 10,
+   "duration": 38.0,
+   "url": "https://www.twitch.tv/lacy/clip/ReliableSpoopyNightingaleLeeroyJenkins-6BxfacsGPjgQrrEf",
+   "created": 1797043818
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "mouse",
+   "title": "Joe learns how to make coke",
    "views": 10,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/AbstruseModernTildeLeeroyJenkins-D9a4F2ezST2NAMOH",
-   "created": 1797021987
+   "duration": 10.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/WonderfulSolidPicklesSmoocherZ-aRBq7-H07x0BKS4U",
+   "created": 1797027811
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "joe got pressed by an npc",
+   "views": 10,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TenuousBlitheParrotSuperVinlin-UlxOHuGILkx4EnCq",
+   "created": 1797068017
   },
   {
    "channel": "illojuan",
@@ -2186,44 +2178,52 @@
    "created": 1797054557
   },
   {
-   "channel": "illojuan",
-   "title": "como",
+   "channel": "clix",
+   "title": "mums",
+   "views": 10,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/clix/clip/AdorableWealthyHummingbirdTakeNRG-V0BhD-nIaLMLE1Fd",
+   "created": 1797030077
+  },
+  {
+   "channel": "clix",
+   "title": "dxxdxd",
+   "views": 10,
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/clix/clip/InterestingPeacefulTurnipWutFace-RGjksGP-vNys3nGA",
+   "created": 1797029939
+  },
+  {
+   "channel": "clix",
+   "title": "\ud83c\udf84 CLIXMAS DAY 8 \ud83c\udf84 20 MOMS COMPETE FOR $20,000 \ud83c\udf84 TRAINWRECKS DAY \ud83c\udf84 10 PC GIVEAWAY \ud83c\udf84 WISHLISTS \ud83c\udf84 COME NOW",
    "views": 10,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/illojuan/clip/SingleThankfulCaribouPunchTrees-TzdSYzgfDvr1Tlyp",
-   "created": 1797090550
+   "url": "https://www.twitch.tv/clix/clip/HonorableEphemeralCrowDoggo-KmlRGQ9-iUUImC_7",
+   "created": 1797033747
   },
   {
-   "channel": "kaicenat",
-   "title": "woah",
+   "channel": "tfue",
+   "title": "jackpot",
    "views": 9,
-   "duration": 38.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/BombasticVainTubersSeemsGood-x3RUxchyEf1ZyLBT",
-   "created": 1797097168
-  },
-  {
-   "channel": "kaicenat",
-   "title": "mmm",
-   "views": 9,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/PunchyCuriousRhinocerosPRChase-0NneX8ahCVB_iXV0",
-   "created": 1797022794
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "\ud83e\udd20",
-   "views": 9,
-   "duration": 33.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PerfectTrappedLegMikeHogu-jgwF82bHbgMDSHES",
-   "created": 1797016132
+   "duration": 20.0,
+   "url": "https://www.twitch.tv/tfue/clip/SmallFancyAsparagusPupper-p9IYYkMkChpDVQh5",
+   "created": 1797054667
   },
   {
    "channel": "ohnepixel",
-   "title": "aa",
+   "title": "aussie crowd",
    "views": 9,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/BloodyFurryKuduPRChase-XdmP1RHlqCG1lZG_",
-   "created": 1797082877
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/EnthusiasticSolidPandaPlanking-V76Wfz--1jefM06t",
+   "created": 1797072326
+  },
+  {
+   "channel": "ohnepixel",
+   "title": "shot",
+   "views": 9,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/AmazonianKindJackalCoolStoryBob-y2szLjglHJ3nfZZT",
+   "created": 1797082854
   },
   {
    "channel": "stableronaldo",
@@ -2243,59 +2243,59 @@
   },
   {
    "channel": "teegrizzley",
-   "title": "love",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 9,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/EnjoyableRealKangarooSwiftRage-VUttt2lSlxk4vApv",
-   "created": 1797064560
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/RenownedAmusedSmoothieMVGame-Wp5-3uGC9bGf0RBq",
+   "created": 1797070426
   },
   {
    "channel": "teegrizzley",
    "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 9,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/SillyDrabPeafowlStoneLightning-3cXnMDlbcIHKZs6c",
-   "created": 1797032575
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/ToughTriangularRatAMPTropPunch-OlDb1NuOALaUoHDD",
+   "created": 1797034096
   },
   {
    "channel": "missmikkaa",
-   "title": "pat",
+   "title": "STEALING SPRUNK EGG",
    "views": 9,
-   "duration": 15.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/SpinelessHeartlessHamYee-QVC7pjUPqFO4EwkC",
-   "created": 1797029680
+   "duration": 55.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/RockyFunOxSMOrc-xqwANGq49NhcOZOC",
+   "created": 1797028319
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "joe got pressed by an npc",
+   "title": ".",
    "views": 9,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TenuousBlitheParrotSuperVinlin-UlxOHuGILkx4EnCq",
-   "created": 1797068017
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/SuaveRelatedWrenTBCheesePull-GdOKb4a2gawx6C62",
+   "created": 1797034824
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "Joe learns how to make coke",
+   "title": "\ud83c\udf84\ud83c\udf84\ud83c\udf84REACT DAY FRIDAY JOIN JOIN JOIN \ud83c\udf84\ud83c\udf84\ud83c\udf84",
    "views": 9,
-   "duration": 10.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/WonderfulSolidPicklesSmoocherZ-aRBq7-H07x0BKS4U",
-   "created": 1797027811
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/DistinctTubularSharkVoHiYo-MCKkYzy3xDeiRYHp",
+   "created": 1797023492
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "joe got pressed by an npc",
+   "title": "abc from what",
    "views": 9,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/TenuousBlitheParrotSuperVinlin-UlxOHuGILkx4EnCq",
-   "created": 1797068017
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EnchantingSpunkySwallowBigBrother-oPRYoPRcQiWMlL8K",
+   "created": 1797021878
   },
   {
    "channel": "illojuan",
-   "title": "Imagina que tienes 2 vacas",
+   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
    "views": 9,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/illojuan/clip/DiligentBelovedClipsmomPeanutButterJellyTime-4xOEhO1v2Gf0Cl7g",
-   "created": 1797088122
+   "duration": 40.0,
+   "url": "https://www.twitch.tv/illojuan/clip/JazzyBenevolentCarabeefUWot-DTqfy3rwHT3GKVUK",
+   "created": 1797034027
   },
   {
    "channel": "illojuan",
@@ -2307,27 +2307,27 @@
   },
   {
    "channel": "illojuan",
-   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
+   "title": "Imagina que tienes 2 vacas",
    "views": 9,
-   "duration": 40.0,
-   "url": "https://www.twitch.tv/illojuan/clip/JazzyBenevolentCarabeefUWot-DTqfy3rwHT3GKVUK",
-   "created": 1797034027
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/illojuan/clip/DiligentBelovedClipsmomPeanutButterJellyTime-4xOEhO1v2Gf0Cl7g",
+   "created": 1797088122
   },
   {
    "channel": "clix",
-   "title": "dxxdxd",
+   "title": "Clix clutches his first win on C8",
    "views": 9,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/clix/clip/InterestingPeacefulTurnipWutFace-RGjksGP-vNys3nGA",
-   "created": 1797029939
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/clix/clip/OriginalConfidentGoblinPeanutButterJellyTime-boYPCDDHZ-_oIw08",
+   "created": 1797029129
   },
   {
    "channel": "clix",
-   "title": "rt fort",
+   "title": "fan wins 40,000 dollar trip",
    "views": 9,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/PlausiblePerfectWrenDeIlluminati-Zsd1BR47vugvZlct",
-   "created": 1797038571
+   "duration": 29.0,
+   "url": "https://www.twitch.tv/clix/clip/GorgeousSmellyDurianBCWarrior-1rfyZ0KM1nPTeaQA",
+   "created": 1797025929
   },
   {
    "channel": "clix",
@@ -2339,35 +2339,59 @@
   },
   {
    "channel": "clix",
-   "title": "mums",
+   "title": "rt fort",
    "views": 9,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/AdorableWealthyHummingbirdTakeNRG-V0BhD-nIaLMLE1Fd",
-   "created": 1797030077
+   "url": "https://www.twitch.tv/clix/clip/PlausiblePerfectWrenDeIlluminati-Zsd1BR47vugvZlct",
+   "created": 1797038571
   },
   {
-   "channel": "kaicenat",
-   "title": "yo",
+   "channel": "tfue",
+   "title": "aseasd",
    "views": 8,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SlipperyMoistDragonflyUncleNox-hwChxyj1me058URt",
-   "created": 1797027034
+   "duration": 53.0,
+   "url": "https://www.twitch.tv/tfue/clip/DarlingLovelyPlumberSuperVinlin-1b3Dj_5rO2QoKE2k",
+   "created": 1797023853
   },
   {
-   "channel": "kaicenat",
-   "title": "Kai is Schizophrenic",
+   "channel": "tfue",
+   "title": "val",
    "views": 8,
-   "duration": 29.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/SweetImpartialBaboonShadyLulu-M8dReLxnNzjMJfNf",
-   "created": 1797033619
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/tfue/clip/AbnegateQuaintTardigradeDAESuppy-vqcUTkCNv3pidIMs",
+   "created": 1797026872
   },
   {
-   "channel": "kaicenat",
-   "title": "bro needs a assistant to connect headphones",
+   "channel": "tfue",
+   "title": "LOL",
    "views": 8,
-   "duration": 11.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/ExquisitePlainPuffinMau5-03ZjzMTClpqlSyEY",
-   "created": 1797098180
+   "duration": 36.0,
+   "url": "https://www.twitch.tv/tfue/clip/AcceptableSplendidNightingaleTheRinger-4QEx-7emqs640KMO",
+   "created": 1797044171
+  },
+  {
+   "channel": "tfue",
+   "title": "lmfaooo not him reporting my clan for cheating",
+   "views": 8,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/tfue/clip/AbrasiveSmallElkVoteYea-h4W6yKFiz3qPiV7D",
+   "created": 1797075410
+  },
+  {
+   "channel": "tfue",
+   "title": "what a kid",
+   "views": 8,
+   "duration": 17.0,
+   "url": "https://www.twitch.tv/tfue/clip/AmericanHilariousMochaJebaited-BKLhSHKSllzpyC7H",
+   "created": 1797033379
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "ishowspeed new iconskin",
+   "views": 8,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/SolidGlutenFreeNuggetsDatBoi-pwHwa5-bIR9ROilM",
+   "created": 1797061855
   },
   {
    "channel": "ohnepixel",
@@ -2379,19 +2403,11 @@
   },
   {
    "channel": "teegrizzley",
-   "title": "whats wrong wit em",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 8,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/SparklingDiligentLlamaUWot-_jIKNXcv8Bea81hA",
-   "created": 1797046845
-  },
-  {
-   "channel": "lacy",
-   "title": "dr",
-   "views": 8,
-   "duration": 53.0,
-   "url": "https://www.twitch.tv/lacy/clip/MiniaturePlayfulMinkOneHand-4vU3_8rT8H90Os8P",
-   "created": 1797037334
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/TrappedHeartlessOctopusImGlitch-SB6pDRYoB9swGQV-",
+   "created": 1797070719
   },
   {
    "channel": "lacy",
@@ -2402,12 +2418,12 @@
    "created": 1797054350
   },
   {
-   "channel": "missmikkaa",
-   "title": "STEALING SPRUNK EGG",
+   "channel": "lacy",
+   "title": "dr",
    "views": 8,
-   "duration": 55.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/RockyFunOxSMOrc-xqwANGq49NhcOZOC",
-   "created": 1797028319
+   "duration": 53.0,
+   "url": "https://www.twitch.tv/lacy/clip/MiniaturePlayfulMinkOneHand-4vU3_8rT8H90Os8P",
+   "created": 1797037334
   },
   {
    "channel": "joe_bartolozzi",
@@ -2418,28 +2434,12 @@
    "created": 1797082706
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "\ud83c\udf84\ud83c\udf84\ud83c\udf84REACT DAY FRIDAY JOIN JOIN JOIN \ud83c\udf84\ud83c\udf84\ud83c\udf84",
+   "channel": "illojuan",
+   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
    "views": 8,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/DistinctTubularSharkVoHiYo-MCKkYzy3xDeiRYHp",
-   "created": 1797023492
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": "abc from what",
-   "views": 8,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EnchantingSpunkySwallowBigBrother-oPRYoPRcQiWMlL8K",
-   "created": 1797021878
-  },
-  {
-   "channel": "joe_bartolozzi",
-   "title": ".",
-   "views": 8,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/SuaveRelatedWrenTBCheesePull-GdOKb4a2gawx6C62",
-   "created": 1797034824
+   "duration": 21.0,
+   "url": "https://www.twitch.tv/illojuan/clip/HappyAwkwardArugulaHotPokket-96t74_3XkZL1Rqex",
+   "created": 1797077348
   },
   {
    "channel": "illojuan",
@@ -2450,44 +2450,20 @@
    "created": 1797020802
   },
   {
-   "channel": "illojuan",
-   "title": "2009 TYPE STREAM \u2b50 LEFT 4 DEAD CUSTOMIZADO \ud83e\udddf\u200d\u2642\ufe0f CLAUDEADA \ud83e\udd16 - Left 4 Dead 2 ft. Andr\u00e9s y Guille",
+   "channel": "clix",
+   "title": "g",
    "views": 8,
-   "duration": 21.0,
-   "url": "https://www.twitch.tv/illojuan/clip/HappyAwkwardArugulaHotPokket-96t74_3XkZL1Rqex",
-   "created": 1797077348
+   "duration": 31.0,
+   "url": "https://www.twitch.tv/clix/clip/EnthusiasticAnimatedTermiteBudBlast-ivZgUfpwkptIRkMz",
+   "created": 1797087326
   },
   {
    "channel": "clix",
-   "title": "NBA PLAYERS",
-   "views": 8,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/clix/clip/InventiveAffluentBisonYouDontSay-uNzETaT_GLZb18Y4",
-   "created": 1797026997
-  },
-  {
-   "channel": "clix",
-   "title": "i",
+   "title": "huh???",
    "views": 8,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/clix/clip/HungryTenuousSnakeWOOP-oUhMshja4FK5zXhK",
-   "created": 1797075987
-  },
-  {
-   "channel": "clix",
-   "title": "mum",
-   "views": 8,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/clix/clip/VibrantHonorableKangarooGingerPower-ApTwZwC1wkXzqiss",
-   "created": 1797029832
-  },
-  {
-   "channel": "clix",
-   "title": "NBA PLAYERS",
-   "views": 8,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/clix/clip/InventiveAffluentBisonYouDontSay-uNzETaT_GLZb18Y4",
-   "created": 1797026997
+   "url": "https://www.twitch.tv/clix/clip/TriumphantGleamingSquidDBstyle-YFsETLbPC62xXb9R",
+   "created": 1797036310
   },
   {
    "channel": "clix",
@@ -2499,19 +2475,11 @@
   },
   {
    "channel": "tfue",
-   "title": "jackpot",
+   "title": "legally blind",
    "views": 7,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/tfue/clip/SmallFancyAsparagusPupper-p9IYYkMkChpDVQh5",
-   "created": 1797054667
-  },
-  {
-   "channel": "tfue",
-   "title": "what a kid",
-   "views": 7,
-   "duration": 17.0,
-   "url": "https://www.twitch.tv/tfue/clip/AmericanHilariousMochaJebaited-BKLhSHKSllzpyC7H",
-   "created": 1797033379
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/tfue/clip/CleanResourcefulDillPJSugar-PzML-i8MBL9f5iNv",
+   "created": 1797035364
   },
   {
    "channel": "tfue",
@@ -2522,76 +2490,28 @@
    "created": 1797040851
   },
   {
-   "channel": "tfue",
-   "title": "lmfaooo not him reporting my clan for cheating",
+   "channel": "hutchmf",
+   "title": "Buffet",
    "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/AbrasiveSmallElkVoteYea-h4W6yKFiz3qPiV7D",
-   "created": 1797075410
+   "duration": 56.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/GlamorousFrigidSkirretCoolStoryBob-u4Tn4_cNpJEPSLG_",
+   "created": 1797039953
   },
   {
-   "channel": "tfue",
-   "title": "legally blind",
+   "channel": "ohnepixel",
+   "title": "1",
    "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/CleanResourcefulDillPJSugar-PzML-i8MBL9f5iNv",
-   "created": 1797035364
+   "duration": 5.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/SarcasticPerfectBarracudaMikeHogu-3yaJWt-ti_5vXflS",
+   "created": 1797072037
   },
   {
-   "channel": "tfue",
+   "channel": "ohnepixel",
    "title": "LOL",
    "views": 7,
-   "duration": 36.0,
-   "url": "https://www.twitch.tv/tfue/clip/AcceptableSplendidNightingaleTheRinger-4QEx-7emqs640KMO",
-   "created": 1797044171
-  },
-  {
-   "channel": "kaicenat",
-   "title": "lo",
-   "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/kaicenat/clip/AuspiciousAbstemiousMonkeyNotLikeThis-s7JsVDQAO5tiBWuj",
-   "created": 1797098298
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "ishowspeed new iconskin",
-   "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/SolidGlutenFreeNuggetsDatBoi-pwHwa5-bIR9ROilM",
-   "created": 1797061855
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "no way bro",
-   "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PatientDeadHyenaHumbleLife-bRr5w_bnfHonENGO",
-   "created": 1797099040
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "1",
-   "views": 7,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/SarcasticPerfectBarracudaMikeHogu-3yaJWt-ti_5vXflS",
-   "created": 1797072037
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "1",
-   "views": 7,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/SarcasticPerfectBarracudaMikeHogu-3yaJWt-ti_5vXflS",
-   "created": 1797072037
-  },
-  {
-   "channel": "ohnepixel",
-   "title": "aussie crowd",
-   "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/EnthusiasticSolidPandaPlanking-V76Wfz--1jefM06t",
-   "created": 1797072326
+   "duration": 16.0,
+   "url": "https://www.twitch.tv/ohnepixel/clip/PiliablePoisedGoblinCopyThis-0N_vQm9stEqrJAUi",
+   "created": 1797072611
   },
   {
    "channel": "ohnepixel",
@@ -2622,24 +2542,40 @@
    "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 7,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/RenownedAmusedSmoothieMVGame-Wp5-3uGC9bGf0RBq",
-   "created": 1797070426
+   "url": "https://www.twitch.tv/teegrizzley/clip/YawningProtectiveDogeKeepo-blJtvfl9e2zIX5S7",
+   "created": 1797070613
   },
   {
    "channel": "teegrizzley",
    "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 7,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ToughTriangularRatAMPTropPunch-OlDb1NuOALaUoHDD",
-   "created": 1797034096
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/GrotesqueDifficultFriesDoggo-Pl3s_rxbm9m3EbQC",
+   "created": 1797051880
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 7,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/ColorfulSilkyPigeonLitty-R055OXqTbHvpVuST",
+   "created": 1797049056
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 7,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/ObliviousGiantWalrusWTRuck-ROWsvCpLrHkVLzJJ",
+   "created": 1797046786
   },
   {
    "channel": "lacy",
-   "title": "6fh",
+   "title": "yr",
    "views": 7,
-   "duration": 47.0,
-   "url": "https://www.twitch.tv/lacy/clip/EndearingRamshackleTroutArsonNoSexy-KxpqMKJa9hVHKTkG",
-   "created": 1797071927
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/ThirstyDistinctCormorantMingLee-WRIxs3RXI6Rdlzxh",
+   "created": 1797037849
   },
   {
    "channel": "lacy",
@@ -2651,6 +2587,14 @@
   },
   {
    "channel": "lacy",
+   "title": "6fh",
+   "views": 7,
+   "duration": 47.0,
+   "url": "https://www.twitch.tv/lacy/clip/EndearingRamshackleTroutArsonNoSexy-KxpqMKJa9hVHKTkG",
+   "created": 1797071927
+  },
+  {
+   "channel": "lacy",
    "title": "lacy crash out",
    "views": 7,
    "duration": 49.0,
@@ -2658,12 +2602,28 @@
    "created": 1797042094
   },
   {
-   "channel": "missmikkaa",
-   "title": "Drops \u2705 Watching The Game Awards (First Time) | PoE 2 Tonight @ 8pm CET | @MissMikkaa on Socials",
+   "channel": "lacy",
+   "title": "thirsty lacy",
    "views": 7,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/FairAmusedWafflePicoMause-D2v9LDuctp07tjw5",
-   "created": 1797013443
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/FineIronicUdonTheTarFu-wV8qfQJEXsoGCnJP",
+   "created": 1797050336
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "OUCH",
+   "views": 7,
+   "duration": 19.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/IcyGorgeousBorkWOOP-vYyPNgdg_FubvpEr",
+   "created": 1797024736
+  },
+  {
+   "channel": "joe_bartolozzi",
+   "title": "iky",
+   "views": 7,
+   "duration": 18.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/BelovedInspiringYakinikuSMOrc-dGNawhtHXgOab7CZ",
+   "created": 1797037264
   },
   {
    "channel": "joe_bartolozzi",
@@ -2682,20 +2642,12 @@
    "created": 1797037860
   },
   {
-   "channel": "joe_bartolozzi",
-   "title": "iky",
-   "views": 7,
-   "duration": 18.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/BelovedInspiringYakinikuSMOrc-dGNawhtHXgOab7CZ",
-   "created": 1797037264
-  },
-  {
    "channel": "illojuan",
-   "title": "carro",
+   "title": "mundial de desayunos",
    "views": 7,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/illojuan/clip/FurryTallMoonKappaClaus-0mEYJOsgOKOro-1v",
-   "created": 1797019873
+   "duration": 19.0,
+   "url": "https://www.twitch.tv/illojuan/clip/LittleIcySkirretSwiftRage-euWEXw1aKTB_i7AV",
+   "created": 1797022932
   },
   {
    "channel": "illojuan",
@@ -2715,6 +2667,14 @@
   },
   {
    "channel": "illojuan",
+   "title": "carro",
+   "views": 7,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/illojuan/clip/FurryTallMoonKappaClaus-0mEYJOsgOKOro-1v",
+   "created": 1797019873
+  },
+  {
+   "channel": "illojuan",
    "title": "zuzto",
    "views": 7,
    "duration": 30.0,
@@ -2722,44 +2682,20 @@
    "created": 1797020297
   },
   {
-   "channel": "illojuan",
-   "title": "mundial de desayunos",
-   "views": 7,
-   "duration": 19.0,
-   "url": "https://www.twitch.tv/illojuan/clip/LittleIcySkirretSwiftRage-euWEXw1aKTB_i7AV",
-   "created": 1797022932
-  },
-  {
-   "channel": "nickmercs",
-   "title": "beam",
+   "channel": "tfue",
+   "title": "GG",
    "views": 6,
-   "duration": 6.0,
-   "url": "https://www.twitch.tv/nickmercs/clip/OnerousCovertWaspFeelsBadMan-yMQ5kEWVLUGO5DDm",
-   "created": 1797015845
-  },
-  {
-   "channel": "nickmercs",
-   "title": "gimmi",
-   "views": 6,
-   "duration": 9.0,
-   "url": "https://www.twitch.tv/nickmercs/clip/EsteemedCourteousCardKevinTurtle-XEkSqxCZcJd7D9Na",
-   "created": 1797015512
+   "duration": 38.0,
+   "url": "https://www.twitch.tv/tfue/clip/PreciousEnchantingYakinikuDatSheffy-4ptT2VJHUvzTWSvP",
+   "created": 1797052006
   },
   {
    "channel": "tfue",
-   "title": "val",
+   "title": "W Homeless",
    "views": 6,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/tfue/clip/AbnegateQuaintTardigradeDAESuppy-vqcUTkCNv3pidIMs",
-   "created": 1797026872
-  },
-  {
-   "channel": "tfue",
-   "title": "aseasd",
-   "views": 6,
-   "duration": 53.0,
-   "url": "https://www.twitch.tv/tfue/clip/DarlingLovelyPlumberSuperVinlin-1b3Dj_5rO2QoKE2k",
-   "created": 1797023853
+   "duration": 27.0,
+   "url": "https://www.twitch.tv/tfue/clip/EndearingInexpensiveSamosaBabyRage-c69JoiA7SOmibVjI",
+   "created": 1797020105
   },
   {
    "channel": "hutchmf",
@@ -2770,12 +2706,44 @@
    "created": 1797022135
   },
   {
-   "channel": "hutchmf",
-   "title": "Buffet",
+   "channel": "ishowspeed",
+   "title": "st",
    "views": 6,
-   "duration": 56.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/GlamorousFrigidSkirretCoolStoryBob-u4Tn4_cNpJEPSLG_",
-   "created": 1797039953
+   "duration": 11.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/DignifiedSavoryEndiveM4xHeh-BijlPaUdNmDY-bwq",
+   "created": 1797069134
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "Miles Morales gets his dad killed by The Prowler!!! (CRIES)",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/DifficultTangentialCheddarSpicyBoy-tL16QFSRMABhzPFy",
+   "created": 1797083553
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "give me the carr",
+   "views": 6,
+   "duration": 55.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/BetterTangentialSnakeMingLee-9gHKns9hcnGlPm2f",
+   "created": 1797089792
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "Miles Morales gets Revenge on The Prowler for killing his dad!!! (KILLS THE PROWLER)",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/SingleSlipperyDurianTebowing-cfXSVzl5GBIycr7p",
+   "created": 1797083803
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "IShowSpeed needs our to help him achieve he\u2019s dream",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/ScrumptiousLightSageOpieOP-aOnhMO0BfIVsMCRS",
+   "created": 1797059960
   },
   {
    "channel": "ohnepixel",
@@ -2786,76 +2754,252 @@
    "created": 1797074288
   },
   {
-   "channel": "ohnepixel",
-   "title": "holy",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 6,
-   "duration": 17.0,
-   "url": "https://www.twitch.tv/ohnepixel/clip/RichSmoggyMochaCclamChamp-mYYtZ67w1LKG3D5u",
-   "created": 1797083714
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/SnappyAlertSandwichDendiFace-uMuM_I3Vyf1i8QV1",
+   "created": 1797051263
   },
   {
-   "channel": "stableronaldo",
-   "title": "you ar e not drake bro ,, inside you is crazy #",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/StrongCheerfulTrollTwitchRPG-o3I-wUGQwDON3E1d",
+   "created": 1797063187
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "punt return",
    "views": 6,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/AgreeableSpunkyPlumageGrammarKing-hbdqlxfXJr0OzfR9",
-   "created": 1797017200
+   "url": "https://www.twitch.tv/teegrizzley/clip/TolerantRamshackleRedpandaUnSane-QsSkyTBDd0jOwwlN",
+   "created": 1797043443
   },
   {
-   "channel": "stableronaldo",
-   "title": "OMG , #FORTNITE #stableronaldo",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 6,
-   "duration": 48.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/VainEnjoyablePepperPJSugar-hPHufJDNpSWBe4aK",
-   "created": 1797015467
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/LightIronicDinosaurRedCoat-6QaWwVRBncob0ntg",
+   "created": 1797064584
   },
   {
-   "channel": "missmikkaa",
-   "title": "OUCH",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 6,
-   "duration": 19.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/IcyGorgeousBorkWOOP-vYyPNgdg_FubvpEr",
-   "created": 1797024736
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/NimbleSlickDragonflyVoHiYo-MNI4Orvqgq_RyXCm",
+   "created": 1797068061
   },
   {
-   "channel": "missmikkaa",
-   "title": "userrname got sniped lol",
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
    "views": 6,
-   "duration": 56.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/HardInventiveCheesePanicBasket-ZCBMaHsDmrvZ9H35",
-   "created": 1797016025
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/CredulousGoodMuleAliens-5pcWehG05KRhDlx5",
+   "created": 1797070492
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "fullys?",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/BitterAdventurousTermitePermaSmug-vs6rexggFnbWTRLp",
+   "created": 1797066284
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/LivelyPiercingSoybeanNinjaGrumpy-viJ_28BrzLHjIL-I",
+   "created": 1797049055
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "goofy",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/PrettyFreezingDogNinjaGrumpy-D-9R6AHjHfJA2fUy",
+   "created": 1797065893
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/SnappyAlertSandwichDendiFace-uMuM_I3Vyf1i8QV1",
+   "created": 1797051263
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/LightIronicDinosaurRedCoat-6QaWwVRBncob0ntg",
+   "created": 1797064584
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "nawww",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/HeartlessBeautifulLattePicoMause-l9UPlByKzrN_fEyA",
+   "created": 1797063232
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "etf",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/ThoughtfulProudGaurStoneLightning--JPwbaeRb9l3X1an",
+   "created": 1797063506
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/AggressiveCulturedFiddleheadsKappaRoss-1b4nHU231KdN2VjU",
+   "created": 1797070393
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/JollyBlightedWalrusStinkyCheese-AS6QFkBoNdKnXP-U",
+   "created": 1797064373
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "damn",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/FragileKitschyCrabsPoooound-4SE6ZX4xK9uwpMMD",
+   "created": 1797046884
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/StrangeRudeAlmondKreygasm-Eh_iVBQ1mBU2VdAC",
+   "created": 1797062709
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/SpunkyDeafKathyFloof-i_pmDgIibSZ9TCWK",
+   "created": 1797051875
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "punt return",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/TolerantRamshackleRedpandaUnSane-QsSkyTBDd0jOwwlN",
+   "created": 1797043443
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/BenevolentSarcasticWasabiNerfRedBlaster-Pl12zyCvo9S2aiR1",
+   "created": 1797062991
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/TriumphantVenomousPlumCclamChamp-yBuzt3EjRbNj_jq7",
+   "created": 1797067743
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/CaringEnthusiasticCobblerRiPepperonis-a-9Izd0gatgL6xLC",
+   "created": 1797070611
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/ExpensiveCheerfulArmadilloKeepo-cz9zoeVVIuS30ruT",
+   "created": 1797043244
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/LivelyPiercingSoybeanNinjaGrumpy-viJ_28BrzLHjIL-I",
+   "created": 1797049055
+  },
+  {
+   "channel": "teegrizzley",
+   "title": "fullys?",
+   "views": 6,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/teegrizzley/clip/BitterAdventurousTermitePermaSmug-vs6rexggFnbWTRLp",
+   "created": 1797066284
+  },
+  {
+   "channel": "lacy",
+   "title": "W",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/SoftQuaintPuffinYouDontSay-CBhzqeGCcY0TacTO",
+   "created": 1797041002
+  },
+  {
+   "channel": "lacy",
+   "title": "\u2b50 ITS CHRISTMAS TIME \u2b50 BAHAMAS \u2b50 REACTIONS & GAMING \u2b50 DRINKING? \u2b50 GAMBLING? \u2b50 POKER TOURNAMENT TOMORROW \u2b50 COREMAS IN 3 DAYS \u2b50 !CLIPPING",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/lacy/clip/TenaciousGleamingKiwiTooSpicy-WPz9kB7JVbqMkS7P",
+   "created": 1797036435
   },
   {
    "channel": "joe_bartolozzi",
-   "title": "lol",
+   "title": "joes HORRID memory",
    "views": 6,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/joe_bartolozzi/clip/EphemeralShortDootBigBrother-HTn51T_zkFh8M1LT",
-   "created": 1797045090
+   "duration": 15.0,
+   "url": "https://www.twitch.tv/joe_bartolozzi/clip/FrozenSoftGullDansGame-6B4CXHNKI3E4b9jt",
+   "created": 1797027721
   },
   {
-   "channel": "nickmercs",
-   "title": "beam",
-   "views": 5,
-   "duration": 8.0,
-   "url": "https://www.twitch.tv/nickmercs/clip/HelplessJazzyMochaSoonerLater-Ea-wFdaEOFgN_AQK",
-   "created": 1797013932
+   "channel": "illojuan",
+   "title": "el de los limones",
+   "views": 6,
+   "duration": 39.0,
+   "url": "https://www.twitch.tv/illojuan/clip/SucculentIntelligentStapleCurseLit-ARP3PX_GfGKf_u1N",
+   "created": 1797100202
   },
   {
-   "channel": "tfue",
-   "title": "W Homeless",
-   "views": 5,
-   "duration": 27.0,
-   "url": "https://www.twitch.tv/tfue/clip/EndearingInexpensiveSamosaBabyRage-c69JoiA7SOmibVjI",
-   "created": 1797020105
+   "channel": "illojuan",
+   "title": "aypz",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/illojuan/clip/VibrantTrappedBaconChefFrank-0CjGbBf47-alwxb3",
+   "created": 1797034031
   },
   {
-   "channel": "tfue",
-   "title": "GG",
-   "views": 5,
-   "duration": 38.0,
-   "url": "https://www.twitch.tv/tfue/clip/PreciousEnchantingYakinikuDatSheffy-4ptT2VJHUvzTWSvP",
-   "created": 1797052006
+   "channel": "illojuan",
+   "title": "\"T\u00edo una pregunta...\"\ud83d\ude02\ud83d\ude02",
+   "views": 6,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/illojuan/clip/FunPricklyRaisinSmoocherZ-XXuEnaKBSBwGiywX",
+   "created": 1797028694
   },
   {
    "channel": "tfue",
@@ -2883,43 +3027,11 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "Miles Morales gets Revenge on The Prowler for killing his dad!!! (KILLS THE PROWLER)",
-   "views": 5,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/SingleSlipperyDurianTebowing-cfXSVzl5GBIycr7p",
-   "created": 1797083803
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "st",
-   "views": 5,
-   "duration": 11.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/DignifiedSavoryEndiveM4xHeh-BijlPaUdNmDY-bwq",
-   "created": 1797069134
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "IShowSpeed needs our to help him achieve he\u2019s dream",
+   "title": "hhv",
    "views": 5,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/ScrumptiousLightSageOpieOP-aOnhMO0BfIVsMCRS",
-   "created": 1797059960
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "Miles Morales gets his dad killed by The Prowler!!! (CRIES)",
-   "views": 5,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/DifficultTangentialCheddarSpicyBoy-tL16QFSRMABhzPFy",
-   "created": 1797083553
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "give me the carr",
-   "views": 5,
-   "duration": 55.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/BetterTangentialSnakeMingLee-9gHKns9hcnGlPm2f",
-   "created": 1797089792
+   "url": "https://www.twitch.tv/ishowspeed/clip/HardFlirtyDotterelDancingBaby-8vlBvuTk2fe2Kkwo",
+   "created": 1797047661
   },
   {
    "channel": "stableronaldo",
@@ -2930,44 +3042,12 @@
    "created": 1797023040
   },
   {
-   "channel": "stableronaldo",
-   "title": "got a gift bby lets goo #fortnite #stableronaldo",
-   "views": 5,
-   "duration": 28.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/UninterestedReliableAlligatorPeoplesChamp-pk59_5O_7YuD8brL",
-   "created": 1797015990
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "channel": "missmikkaa",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 5,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/AggressiveCulturedFiddleheadsKappaRoss-1b4nHU231KdN2VjU",
-   "created": 1797070393
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 5,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/TrappedHeartlessOctopusImGlitch-SB6pDRYoB9swGQV-",
-   "created": 1797070719
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 5,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ColorfulSilkyPigeonLitty-R055OXqTbHvpVuST",
-   "created": 1797049056
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 5,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/YawningProtectiveDogeKeepo-blJtvfl9e2zIX5S7",
-   "created": 1797070613
+   "url": "https://www.twitch.tv/missmikkaa/clip/EphemeralCourteousShallotKlappa-dIbwtsFNiy7DtNHz",
+   "created": 1797086854
   },
   {
    "channel": "nickmercs",
@@ -2976,14 +3056,6 @@
    "duration": 11.0,
    "url": "https://www.twitch.tv/nickmercs/clip/SullenAttractiveTaroPicoMause-wppaCfcXH-Sd8boS",
    "created": 1797028992
-  },
-  {
-   "channel": "nickmercs",
-   "title": "NEW FORTNITE UPDATE W/ THE BOYS!\ud83d\udd25",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/nickmercs/clip/BitterTrappedKumquatHeyGirl-vNA-tWCKPJyIWAzk",
-   "created": 1797017867
   },
   {
    "channel": "tfue",
@@ -2995,6 +3067,14 @@
   },
   {
    "channel": "hutchmf",
+   "title": "fishin",
+   "views": 4,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/MoralLovelyBoarCopyThis-LWSKNQsfJHSO3ug1",
+   "created": 1797098869
+  },
+  {
+   "channel": "hutchmf",
    "title": "dddd",
    "views": 4,
    "duration": 30.0,
@@ -3003,91 +3083,43 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "hhv",
+   "title": "is",
    "views": 4,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/HardFlirtyDotterelDancingBaby-8vlBvuTk2fe2Kkwo",
-   "created": 1797047661
+   "url": "https://www.twitch.tv/ishowspeed/clip/EagerCrypticGerbilHumbleLife-LmFMMezmagWZsOtn",
+   "created": 1797044420
   },
   {
-   "channel": "stableronaldo",
-   "title": "YOU ARE DRAKE BRO,, #FORTNITE #stableronaldo",
-   "views": 4,
-   "duration": 33.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/AttractivePiliableHamsterDoritosChip-dxxqhjT0EHKir83F",
-   "created": 1797016859
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ExpensiveCheerfulArmadilloKeepo-cz9zoeVVIuS30ruT",
-   "created": 1797043244
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/NimbleSlickDragonflyVoHiYo-MNI4Orvqgq_RyXCm",
-   "created": 1797068061
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/SavorySneakyEggnogOneHand-gg-DfmepV2eyxWCL",
-   "created": 1797067737
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/MoistWittyMartenDAESuppy-LVdiI0TqXSoT8n2c",
-   "created": 1797026850
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 4,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/SavorySneakyEggnogOneHand-gg-DfmepV2eyxWCL",
-   "created": 1797067737
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "channel": "ishowspeed",
+   "title": "ge",
    "views": 4,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/HealthySleepyNostrilPipeHype-YeV3pa1_QUYAep2K",
-   "created": 1797049060
+   "url": "https://www.twitch.tv/ishowspeed/clip/ObservantDirtyLionArsonNoSexy-9J4_j-v_6VXIGrP_",
+   "created": 1797067434
   },
   {
-   "channel": "missmikkaa",
-   "title": "!DROPS \u2705 Path of Exile 2 1.0 Launch! | !PoE2 #ad",
-   "views": 4,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/AffluentTameCurlewCclamChamp-AYiXun8MUfSpNVRb",
-   "created": 1797015816
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "channel": "ishowspeed",
+   "title": "ishospeed",
    "views": 4,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/EphemeralCourteousShallotKlappa-dIbwtsFNiy7DtNHz",
-   "created": 1797086854
+   "url": "https://www.twitch.tv/ishowspeed/clip/PopularPlausibleMacaroniShadyLulu-JWrT6MabUbiHncvx",
+   "created": 1797091026
   },
   {
-   "channel": "nickmercs",
-   "title": "NEW FORTNITE UPDATE W/ THE BOYS!\ud83d\udd25",
-   "views": 3,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/nickmercs/clip/TawdryTubularDootFUNgineer-Yg8aaaxgorQFQqr1",
-   "created": 1797017840
+   "channel": "ishowspeed",
+   "title": "re",
+   "views": 4,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/RoughDarlingLyrebirdNomNom-_mAR5mhILRgjb-KV",
+   "created": 1797066840
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "hf",
+   "views": 4,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/HomelyPerfectMoosePeoplesChamp-f0WJmOzH1ltvDZWP",
+   "created": 1797046692
   },
   {
    "channel": "nickmercs",
@@ -3099,22 +3131,6 @@
   },
   {
    "channel": "tfue",
-   "title": "SOLO WIPE",
-   "views": 3,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/tfue/clip/SpikyInnocentCougarPunchTrees-KOLAG0jeUavlCrg6",
-   "created": 1797013618
-  },
-  {
-   "channel": "tfue",
-   "title": ".",
-   "views": 3,
-   "duration": 31.0,
-   "url": "https://www.twitch.tv/tfue/clip/TsundereRacyCheeseKippa-_sA7ulgjIVxkVTUz",
-   "created": 1797026443
-  },
-  {
-   "channel": "tfue",
    "title": "Tfue: Viewer signal: +643 viewers (+7.0%)",
    "views": 3,
    "duration": 60.0,
@@ -3123,11 +3139,11 @@
   },
   {
    "channel": "tfue",
-   "title": "push",
+   "title": "Cinema",
    "views": 3,
-   "duration": 24.0,
-   "url": "https://www.twitch.tv/tfue/clip/BombasticIcyNikudonKappaRoss-GLDK2KE5xSNDFN4K",
-   "created": 1797053213
+   "duration": 52.0,
+   "url": "https://www.twitch.tv/tfue/clip/StrongPeppyMageAliens-NaXxYB9vsQwzZRGb",
+   "created": 1797048752
   },
   {
    "channel": "tfue",
@@ -3139,35 +3155,43 @@
   },
   {
    "channel": "tfue",
-   "title": "Cinema",
+   "title": "push",
    "views": 3,
-   "duration": 52.0,
-   "url": "https://www.twitch.tv/tfue/clip/StrongPeppyMageAliens-NaXxYB9vsQwzZRGb",
-   "created": 1797048752
+   "duration": 24.0,
+   "url": "https://www.twitch.tv/tfue/clip/BombasticIcyNikudonKappaRoss-GLDK2KE5xSNDFN4K",
+   "created": 1797053213
   },
   {
-   "channel": "ishowspeed",
-   "title": "ishospeed",
+   "channel": "tfue",
+   "title": ".",
    "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PopularPlausibleMacaroniShadyLulu-JWrT6MabUbiHncvx",
-   "created": 1797091026
+   "duration": 31.0,
+   "url": "https://www.twitch.tv/tfue/clip/TsundereRacyCheeseKippa-_sA7ulgjIVxkVTUz",
+   "created": 1797026443
   },
   {
-   "channel": "ishowspeed",
-   "title": "ge",
+   "channel": "tfue",
+   "title": "w",
    "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/ObservantDirtyLionArsonNoSexy-9J4_j-v_6VXIGrP_",
-   "created": 1797067434
+   "duration": 19.0,
+   "url": "https://www.twitch.tv/tfue/clip/BumblingDoubtfulAlbatrossPeteZarollTie-eH33tFvRdpDzrx_i",
+   "created": 1797102220
   },
   {
-   "channel": "ishowspeed",
-   "title": "is",
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
    "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/EagerCrypticGerbilHumbleLife-LmFMMezmagWZsOtn",
-   "created": 1797044420
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/FurryBlindingChickenTBTacoRight-DMHao2SfvjRc87zQ",
+   "created": 1797089231
+  },
+  {
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "views": 3,
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/GracefulCrispyPonyBCWarrior-DO4TglPF9qHkxhpb",
+   "created": 1797090484
   },
   {
    "channel": "ishowspeed",
@@ -3186,116 +3210,36 @@
    "created": 1797061101
   },
   {
-   "channel": "ishowspeed",
-   "title": "re",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/RoughDarlingLyrebirdNomNom-_mAR5mhILRgjb-KV",
-   "created": 1797066840
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "ishospeed",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PopularPlausibleMacaroniShadyLulu-JWrT6MabUbiHncvx",
-   "created": 1797091026
-  },
-  {
    "channel": "stableronaldo",
-   "title": "G",
+   "title": "ron jjoe",
+   "views": 3,
+   "duration": 55.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/CooperativeDiligentSnoodSquadGoals-8J5CBV3tmZm8tAr5",
+   "created": 1797039319
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "gaming tierlist",
    "views": 3,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/NaiveRenownedDuckRaccAttack-HKhy1xsVMdhF3U2p",
-   "created": 1797015441
+   "url": "https://www.twitch.tv/missmikkaa/clip/DarlingSwissGoshawkDoubleRainbow-d4i3IzXn9FiA69J7",
+   "created": 1797090224
   },
   {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/CredulousGoodMuleAliens-5pcWehG05KRhDlx5",
-   "created": 1797070492
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/GrotesqueDifficultFriesDoggo-Pl3s_rxbm9m3EbQC",
-   "created": 1797051880
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
+   "channel": "missmikkaa",
+   "title": "\ud83d\udc4b\ud83d\udc4b",
    "views": 3,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/IntelligentDeafSnoodKeyboardCat-vS6TG8cFX_lui1EI",
-   "created": 1797032606
+   "url": "https://www.twitch.tv/missmikkaa/clip/ImpossibleSmellyUdonBCouch-kiuP33rsPHknjyIL",
+   "created": 1797091554
   },
   {
-   "channel": "teegrizzley",
-   "title": "punt return",
+   "channel": "missmikkaa",
+   "title": "Collective blowing!",
    "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/TolerantRamshackleRedpandaUnSane-QsSkyTBDd0jOwwlN",
-   "created": 1797043443
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/PreciousTsundereAardvarkFunRun-xK-9BRFCKe3rGSgY",
-   "created": 1797047223
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/TriangularHappyCobraANELE-RhcDf4FctAl9s49P",
-   "created": 1797070419
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "nawww",
-   "views": 3,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/HeartlessBeautifulLattePicoMause-l9UPlByKzrN_fEyA",
-   "created": 1797063232
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/DeliciousYawningMagePunchTrees-uLQ9sIW11FP4HATj",
-   "created": 1797063198
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/JollyBlightedWalrusStinkyCheese-AS6QFkBoNdKnXP-U",
-   "created": 1797064373
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "goofy",
-   "views": 3,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/PrettyFreezingDogNinjaGrumpy-D-9R6AHjHfJA2fUy",
-   "created": 1797065893
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 3,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/LitigiousLazySaladHoneyBadger-m-nwcxhq-9Kt9iPF",
-   "created": 1797067634
+   "duration": 13.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/FriendlyAbstruseCakeKappaRoss-Yzm04fEzJMViX001",
+   "created": 1797087627
   },
   {
    "channel": "missmikkaa",
@@ -3307,59 +3251,35 @@
   },
   {
    "channel": "tfue",
-   "title": "Tfue: Viewer signal: +713 viewers (+5.7%)",
+   "title": "exactly",
    "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/tfue/clip/CarelessFantasticDragonfruitFeelsBadMan-bec_CkeP1OS0xfEP",
-   "created": 1797023430
+   "duration": 13.0,
+   "url": "https://www.twitch.tv/tfue/clip/HorribleBlatantChoughMcaT-VSkQpRP9qyvI0Ube",
+   "created": 1797100914
   },
   {
    "channel": "tfue",
-   "title": "Tfue: Viewer signal: +1,284 viewers (+10.0%)",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/tfue/clip/CallousBlazingSmoothieFrankerZ-uXxeHO7l49xO0gcz",
-   "created": 1797019820
-  },
-  {
-   "channel": "tfue",
-   "title": "Stable Ronaldo stream snipe Tfue",
-   "views": 2,
-   "duration": 18.0,
-   "url": "https://www.twitch.tv/tfue/clip/CuriousTemperedRutabagaM4xHeh-KolN8yH0T5yAtAAW",
-   "created": 1797025939
-  },
-  {
-   "channel": "tfue",
-   "title": "chat lost it here",
+   "title": "Tfue's reaction",
    "views": 2,
    "duration": 35.0,
-   "url": "https://www.twitch.tv/tfue/clip/ClearAntediluvianSwallowAliens-sv2ZSZa7X7ZsXtyr",
-   "created": 1797015888
+   "url": "https://www.twitch.tv/tfue/clip/AmazingPlainCocoaYouDontSay-coYJgCJgdX61EkLn",
+   "created": 1797052280
   },
   {
    "channel": "tfue",
-   "title": "lol",
+   "title": "this is the cleanest play you'll see today",
    "views": 2,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/tfue/clip/GiantConsiderateOxPeteZarollTie-36EEPNmK8FDDqHtV",
-   "created": 1797014923
+   "duration": 35.0,
+   "url": "https://www.twitch.tv/tfue/clip/PrettyFancyLettuceKappaClaus-SRHB2YtnompIbWjG",
+   "created": 1797062168
   },
   {
    "channel": "tfue",
-   "title": "lol",
+   "title": "flying from all the sides",
    "views": 2,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/tfue/clip/KathishApatheticPonyKeepo-0kP698b-y1ogJK3r",
-   "created": 1797014331
-  },
-  {
-   "channel": "tfue",
-   "title": "unlucky",
-   "views": 2,
-   "duration": 32.0,
-   "url": "https://www.twitch.tv/tfue/clip/SecretiveDeterminedLobsterTakeNRG--d6r0afsuLm9r69C",
-   "created": 1797036700
+   "url": "https://www.twitch.tv/tfue/clip/NeighborlyHappyRedpandaKappaPride--RJuSG5TvvWBgAP1",
+   "created": 1797029855
   },
   {
    "channel": "tfue",
@@ -3371,19 +3291,43 @@
   },
   {
    "channel": "tfue",
-   "title": "this is the cleanest play you'll see today",
+   "title": "unlucky",
    "views": 2,
-   "duration": 35.0,
-   "url": "https://www.twitch.tv/tfue/clip/PrettyFancyLettuceKappaClaus-SRHB2YtnompIbWjG",
-   "created": 1797062168
+   "duration": 32.0,
+   "url": "https://www.twitch.tv/tfue/clip/SecretiveDeterminedLobsterTakeNRG--d6r0afsuLm9r69C",
+   "created": 1797036700
   },
   {
-   "channel": "hutchmf",
-   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "channel": "tfue",
+   "title": ".",
    "views": 2,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/GracefulCrispyPonyBCWarrior-DO4TglPF9qHkxhpb",
-   "created": 1797090484
+   "duration": 6.0,
+   "url": "https://www.twitch.tv/tfue/clip/PlumpGorgeousSparrowJebaited-ayAkKookiaV3HIaZ",
+   "created": 1797042344
+  },
+  {
+   "channel": "tfue",
+   "title": "Tfue: Viewer signal: +1,284 viewers (+10.0%)",
+   "views": 2,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/tfue/clip/CallousBlazingSmoothieFrankerZ-uXxeHO7l49xO0gcz",
+   "created": 1797019820
+  },
+  {
+   "channel": "tfue",
+   "title": ".",
+   "views": 2,
+   "duration": 6.0,
+   "url": "https://www.twitch.tv/tfue/clip/PlumpGorgeousSparrowJebaited-ayAkKookiaV3HIaZ",
+   "created": 1797042344
+  },
+  {
+   "channel": "tfue",
+   "title": "Tfue: Viewer signal: +713 viewers (+5.7%)",
+   "views": 2,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/tfue/clip/CarelessFantasticDragonfruitFeelsBadMan-bec_CkeP1OS0xfEP",
+   "created": 1797023430
   },
   {
    "channel": "hutchmf",
@@ -3394,20 +3338,12 @@
    "created": 1797045360
   },
   {
-   "channel": "hutchmf",
-   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
-   "views": 2,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/FurryBlindingChickenTBTacoRight-DMHao2SfvjRc87zQ",
-   "created": 1797089231
-  },
-  {
    "channel": "ishowspeed",
-   "title": "dieddd",
+   "title": "gta",
    "views": 2,
-   "duration": 49.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PhilanthropicFrigidBubbleteaAliens-6lWJFG6IEQxAVBXZ",
-   "created": 1797090363
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/AbrasiveCallousEyeballBrokeBack-z97D1KGnUtbfZI4b",
+   "created": 1797074194
   },
   {
    "channel": "ishowspeed",
@@ -3419,11 +3355,11 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "gta",
+   "title": "dieddd",
    "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/AbrasiveCallousEyeballBrokeBack-z97D1KGnUtbfZI4b",
-   "created": 1797074194
+   "duration": 49.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/PhilanthropicFrigidBubbleteaAliens-6lWJFG6IEQxAVBXZ",
+   "created": 1797090363
   },
   {
    "channel": "ishowspeed",
@@ -3443,11 +3379,43 @@
   },
   {
    "channel": "stableronaldo",
-   "title": "sww",
+   "title": "THIS IS A FIVE ,,,,,,,broe need a dress up for the first game # fortnite #stableronaldo",
    "views": 2,
-   "duration": 43.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/MushyBadLardSeemsGood-dVtTeFJdYH-J2Vnw",
-   "created": 1797016689
+   "duration": 37.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/EvilBrightReindeerKappaPride-pqiYMRoGGGv2ifez",
+   "created": 1797018713
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "smar glass swedish to eng",
+   "views": 2,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/CuteWonderfulDillOpieOP-Hh7F1KWLjXij6kBp",
+   "created": 1797089121
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Accidentally hits the same emote",
+   "views": 2,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/SilkyFunYakinikuHeyGirl-qGRrZB5sD9heKwB4",
+   "created": 1797036506
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Bro is not drake",
+   "views": 2,
+   "duration": 53.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/DeliciousRoughPlumageFutureMan-Hkw4HJvNuZtoxMLZ",
+   "created": 1797029095
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Inspired by clix",
+   "views": 2,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/RepleteMoldyZebraDBstyle-o27TlwLmfQ6ZzdYf",
+   "created": 1797037054
   },
   {
    "channel": "stableronaldo",
@@ -3459,11 +3427,11 @@
   },
   {
    "channel": "stableronaldo",
-   "title": "ron jjoe",
+   "title": "deja vu",
    "views": 2,
-   "duration": 55.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/CooperativeDiligentSnoodSquadGoals-8J5CBV3tmZm8tAr5",
-   "created": 1797039319
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/GleamingAuspiciousHarePMSTwin-EkNmSGVYSCGPA2pc",
+   "created": 1797055004
   },
   {
    "channel": "stableronaldo",
@@ -3483,11 +3451,11 @@
   },
   {
    "channel": "stableronaldo",
-   "title": "ss",
+   "title": "Accidentally hits the same emote",
    "views": 2,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/RichGracefulSushiKevinTurtle-VheCBmXVozjL-ArS",
-   "created": 1797039132
+   "url": "https://www.twitch.tv/stableronaldo/clip/SilkyFunYakinikuHeyGirl-qGRrZB5sD9heKwB4",
+   "created": 1797036506
   },
   {
    "channel": "stableronaldo",
@@ -3498,156 +3466,12 @@
    "created": 1797058276
   },
   {
-   "channel": "stableronaldo",
-   "title": ".",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/AttractiveUgliestNostrilRitzMitz-9D57MTq3hxs8slQa",
-   "created": 1797014243
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "deja vu",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/GleamingAuspiciousHarePMSTwin-EkNmSGVYSCGPA2pc",
-   "created": 1797055004
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "Ron rages\ud83d\ude02",
-   "views": 2,
-   "duration": 19.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/AmericanTawdryDolphinSaltBae-SeJkUfeYJyrq6T-U",
-   "created": 1797036528
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "ambulance",
-   "views": 2,
-   "duration": 10.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/OriginalTsundereOpossumCharlieBitMe-yMHtZLC5DqABXz6c",
-   "created": 1797041463
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "Accidentally hits the same emote",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/SilkyFunYakinikuHeyGirl-qGRrZB5sD9heKwB4",
-   "created": 1797036506
-  },
-  {
-   "channel": "stableronaldo",
-   "title": "Inspired by clix",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/RepleteMoldyZebraDBstyle-o27TlwLmfQ6ZzdYf",
-   "created": 1797037054
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ObliviousGiantWalrusWTRuck-ROWsvCpLrHkVLzJJ",
-   "created": 1797046786
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "etf",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ThoughtfulProudGaurStoneLightning--JPwbaeRb9l3X1an",
-   "created": 1797063506
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "frost got water dumped",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/AdventurousAdorableReubenKappaClaus-1y01xKosVk2XvRES",
-   "created": 1797063671
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "damn",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/FragileKitschyCrabsPoooound-4SE6ZX4xK9uwpMMD",
-   "created": 1797046884
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/BenevolentSarcasticWasabiNerfRedBlaster-Pl12zyCvo9S2aiR1",
-   "created": 1797062991
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "fullys?",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/BitterAdventurousTermitePermaSmug-vs6rexggFnbWTRLp",
-   "created": 1797066284
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/ObliviousGiantWalrusWTRuck-ROWsvCpLrHkVLzJJ",
-   "created": 1797046786
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/StrongCheerfulTrollTwitchRPG-o3I-wUGQwDON3E1d",
-   "created": 1797063187
-  },
-  {
-   "channel": "teegrizzley",
-   "title": "STAY FROZEN! | !aks !dae | ICONIC RP",
-   "views": 2,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/teegrizzley/clip/StrangeRudeAlmondKreygasm-Eh_iVBQ1mBU2VdAC",
-   "created": 1797062709
-  },
-  {
    "channel": "missmikkaa",
-   "title": "Collective blowing!",
+   "title": "Loot",
    "views": 2,
-   "duration": 13.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/FriendlyAbstruseCakeKappaRoss-Yzm04fEzJMViX001",
-   "created": 1797087627
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/GleamingBoldGoblinStrawBeary-Q6jEuAS0FFnpkgw9",
-   "created": 1797087140
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "!DROPS \u2705 SSF Duelist | Path of Exile 2 1.0 Launch! | !PoE2 #ad",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/LivelyMoralPlumThisIsSparta-XgCx1Rup9Ye8JUB_",
-   "created": 1797015904
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "!DROPS \u2705 Path of Exile 2 1.0 Launch Waitingroom! | !PoE2 #ad",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/SpikyReliableCiderRlyTho-iT6N8XdxaWiidEw2",
-   "created": 1797015565
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/ColorfulGleamingHamWOOP-_2HAmIovF-XwLcT_",
+   "created": 1797099779
   },
   {
    "channel": "missmikkaa",
@@ -3667,27 +3491,11 @@
   },
   {
    "channel": "missmikkaa",
-   "title": "gaming tierlist",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 2,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/DarlingSwissGoshawkDoubleRainbow-d4i3IzXn9FiA69J7",
-   "created": 1797090224
-  },
-  {
-   "channel": "timthetatman",
-   "title": "its you",
-   "views": 2,
-   "duration": 53.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/AbstruseTrustworthyAlfalfaItsBoshyTime-uV5fZ3l8pOZjXIXa",
-   "created": 1797016303
-  },
-  {
-   "channel": "timthetatman",
-   "title": ".",
-   "views": 2,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/ZanyUgliestPlumPeoplesChamp-WRQu07TUKjH8Mgc0",
-   "created": 1797014419
+   "url": "https://www.twitch.tv/missmikkaa/clip/GleamingBoldGoblinStrawBeary-Q6jEuAS0FFnpkgw9",
+   "created": 1797087140
   },
   {
    "channel": "nickmercs",
@@ -3698,20 +3506,52 @@
    "created": 1797058462
   },
   {
-   "channel": "hutchmf",
-   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "channel": "tfue",
+   "title": "cheater",
    "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/KitschyQuaintAardvarkDansGame-Hu3o9CXf9UTLKeM7",
-   "created": 1797094356
+   "duration": 23.0,
+   "url": "https://www.twitch.tv/tfue/clip/LachrymoseEmpathicWolfKlappa-SiogweJy90WvszhR",
+   "created": 1797104338
+  },
+  {
+   "channel": "tfue",
+   "title": "meowwww",
+   "views": 1,
+   "duration": 50.0,
+   "url": "https://www.twitch.tv/tfue/clip/SincereGoodMeatloafHumbleLife-NopxLg4UYrEmjTN4",
+   "created": 1797104350
   },
   {
    "channel": "hutchmf",
    "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
    "views": 1,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/LuckyCrispyAxeJonCarnage-lT5qKbWH4oyT9j0_",
-   "created": 1797094885
+   "url": "https://www.twitch.tv/hutchmf/clip/AthleticShySashimiPipeHype-NaueLhiM5rWQNM_s",
+   "created": 1797103662
+  },
+  {
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/AntsyCautiousQueleaHassaanChop-zhZ559r6N3JpEstA",
+   "created": 1797101391
+  },
+  {
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/StupidImpartialCroquetteVoteYea-nDeLC1llvubT2MMM",
+   "created": 1797100980
+  },
+  {
+   "channel": "hutchmf",
+   "title": "Hutch Sym Nadeshot loose 3v1",
+   "views": 1,
+   "duration": 56.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/HyperSpinelessOstrichOpieOP-CcOpR3r6ra3VtCBo",
+   "created": 1797095156
   },
   {
    "channel": "hutchmf",
@@ -3720,6 +3560,14 @@
    "duration": 60.0,
    "url": "https://www.twitch.tv/hutchmf/clip/GentleLongDragonSpicyBoy-LoKqm5U6kaKtxZ9C",
    "created": 1797095458
+  },
+  {
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/AbrasiveModernHorseradishVoHiYo-XIqhrYlntb_i40oT",
+   "created": 1797090546
   },
   {
    "channel": "hutchmf",
@@ -3742,64 +3590,40 @@
    "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
    "views": 1,
    "duration": 60.0,
-   "url": "https://www.twitch.tv/hutchmf/clip/AbrasiveModernHorseradishVoHiYo-XIqhrYlntb_i40oT",
-   "created": 1797090546
+   "url": "https://www.twitch.tv/hutchmf/clip/GentleLongDragonSpicyBoy-LoKqm5U6kaKtxZ9C",
+   "created": 1797095458
+  },
+  {
+   "channel": "hutchmf",
+   "title": "Hutch Sym Nadeshot loose 3v1",
+   "views": 1,
+   "duration": 56.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/HyperSpinelessOstrichOpieOP-CcOpR3r6ra3VtCBo",
+   "created": 1797095156
+  },
+  {
+   "channel": "hutchmf",
+   "title": "LOL Hutch in my game",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/ObliqueGeniusGoblinThisIsSparta-wgC8WAOL5OTvu_Gn",
+   "created": 1797102600
+  },
+  {
+   "channel": "hutchmf",
+   "title": "SLURP SATURDAY! | FORMER CARTEL OVERLORD GETS JUICED",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/hutchmf/clip/AthleticShySashimiPipeHype-NaueLhiM5rWQNM_s",
+   "created": 1797103662
   },
   {
    "channel": "ishowspeed",
-   "title": "aint no way bro**",
+   "title": "gta61",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/AuspiciousSolidMochaRitzMitz-I6UkmFA1Y88_T2ZP",
-   "created": 1797099229
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "speed first reaction to gta 6",
-   "views": 1,
-   "duration": 36.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PowerfulTalentedCobraHassanChop-C7ZEaGnjcN7fbjn7",
-   "created": 1797042005
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "1",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/TransparentEsteemedCamelShazBotstix-cf84WYkOPzbZ82BX",
-   "created": 1797044913
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "1",
-   "views": 1,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/GracefulCovertAyeayeUWot-jKdb4vjAqeIFR3rZ",
-   "created": 1797043874
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "1",
-   "views": 1,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PrettyIgnorantAirGuitarResidentSleeper-Yt7TaPOBHRs78C3Y",
-   "created": 1797044150
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "2",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/KawaiiEnjoyableJellyfishOhMyDog-Asjb1OnkLCkRB448",
-   "created": 1797044214
-  },
-  {
-   "channel": "ishowspeed",
-   "title": "a",
-   "views": 1,
-   "duration": 52.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/BraveWiseGarbageBrainSlug-RkUpaBwdzEXHQXo9",
-   "created": 1797085258
+   "url": "https://www.twitch.tv/ishowspeed/clip/CrunchyEndearingGoldfishFutureMan-3DiWzNHRIlK80wKV",
+   "created": 1797101075
   },
   {
    "channel": "ishowspeed",
@@ -3811,11 +3635,11 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "speed got a shoe brand",
+   "title": "new. g cf th bb. hcfcs.  gnv v.  ghbv cf ghats vffz",
    "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/NurturingSullenJaguarMVGame-IimeXNRKeLBgvIv8",
-   "created": 1797087849
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/CogentCourteousGullGOWSkull-uNqTx7ilQv6BmDaR",
+   "created": 1797090382
   },
   {
    "channel": "ishowspeed",
@@ -3827,19 +3651,35 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "hsvndv",
+   "title": "Ghana",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PreciousReliableAsteriskKappaPride-oPbfcIt5ZA1sDK5a",
-   "created": 1797088315
+   "url": "https://www.twitch.tv/ishowspeed/clip/StormyBumblingTildeChefFrank-ERwCHK3SLY9xQLK6",
+   "created": 1797087721
   },
   {
    "channel": "ishowspeed",
-   "title": "ghfg",
+   "title": "gulfi",
    "views": 1,
-   "duration": 20.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/ObedientChillyYamOSfrog-FAIEyf5yvc7fQCI5",
-   "created": 1797086500
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/IncredulousStrongGnatSquadGoals--ipMoc1oP_7gBCDN",
+   "created": 1797090506
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "speed meets teddy",
+   "views": 1,
+   "duration": 49.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/PlayfulCovertMochaBigBrother-W1zXWJCaM_skveQr",
+   "created": 1797090514
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "chat",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/GorgeousAverageVampireSoonerLater-vuCDZhTxe_XF5-Wj",
+   "created": 1797090108
   },
   {
    "channel": "ishowspeed",
@@ -3851,51 +3691,115 @@
   },
   {
    "channel": "ishowspeed",
-   "title": "speed meets teddy",
-   "views": 1,
-   "duration": 49.0,
-   "url": "https://www.twitch.tv/ishowspeed/clip/PlayfulCovertMochaBigBrother-W1zXWJCaM_skveQr",
-   "created": 1797090514
-  },
-  {
-   "channel": "stableronaldo",
    "title": "a",
    "views": 1,
-   "duration": 59.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/SuaveDrabChickenDansGame-BVxFM1NqMoOvDdTh",
-   "created": 1797099314
+   "duration": 52.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/BraveWiseGarbageBrainSlug-RkUpaBwdzEXHQXo9",
+   "created": 1797085258
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "h",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/AmorphousSpotlessWolfSaltBae-etHZ2quFFHjHdWn5",
+   "created": 1797083582
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "gb hg hbc",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/ZanyCrepuscularSowGOWSkull-4NDe1r_Fr5Pw3TUe",
+   "created": 1797090848
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "speed",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/ColdbloodedPhilanthropicPigeonWow-0sMrDtm-jnNeoHKM",
+   "created": 1797090763
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "Ghana",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/ImpossibleRoughCougarPeanutButterJellyTime-68IPjR3b9iSup2cX",
+   "created": 1797090587
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "should",
+   "views": 1,
+   "duration": 10.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/BombasticColdApePeanutButterJellyTime-y2-M50PesaEpHTIk",
+   "created": 1797090343
+  },
+  {
+   "channel": "ishowspeed",
+   "title": "hgghh",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/ishowspeed/clip/GloriousIntelligentKathyOSkomodo-FZWXiky0pJoLYmj9",
+   "created": 1797089003
   },
   {
    "channel": "stableronaldo",
-   "title": "They are having too much fun with this drake skin",
+   "title": "ron and marlon",
    "views": 1,
-   "duration": 22.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/KnottyGleamingShieldGrammarKing-i50-A_Tga3jmU9qb",
-   "created": 1797042643
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/StylishRepleteRamenHumbleLife-o3tw7zAAE47SlghF",
+   "created": 1797103223
   },
   {
    "channel": "stableronaldo",
-   "title": "a",
+   "title": "dssg",
    "views": 1,
-   "duration": 37.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/TawdryLivelyBoarPraiseIt-4J2JXaGfal7pwjsx",
-   "created": 1797040657
+   "duration": 14.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/KitschyModernAirGuitarBuddhaBar-m56RNr489W3lqwpR",
+   "created": 1797100002
   },
   {
    "channel": "stableronaldo",
-   "title": "idk bout that",
+   "title": "s",
    "views": 1,
-   "duration": 5.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/OpenSilkyScorpionOptimizePrime-Nr1OgMojHhysC8Cn",
-   "created": 1797042013
+   "duration": 12.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/CrowdedSweetGarbageLeeroyJenkins-Fu-Q1hofpCgSJ5GW",
+   "created": 1797099189
   },
   {
    "channel": "stableronaldo",
-   "title": "Los goes in hot tube fully colthed",
+   "title": "ron trolls jinx",
    "views": 1,
-   "duration": 32.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/VictoriousPopularStarlingPogChamp-J3TRqarSDzYRQlB0",
-   "created": 1797038398
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/FrigidHeadstrongBillFUNgineer-EQPeUJx0ic4q4fxs",
+   "created": 1797088461
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "los tryna ignore it",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/PricklyAttractiveClintSmoocherZ-okM2NG1X8ErDIfhD",
+   "created": 1797085211
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "storm breaker",
+   "views": 1,
+   "duration": 18.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/LovelyUglyOcelotANELE-SfGW9wykGllOxBsz",
+   "created": 1797073535
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "marlon",
+   "views": 1,
+   "duration": 9.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/AveragePunchyClamMoreCowbell-6bo02vdDqNm77JdZ",
+   "created": 1797073741
   },
   {
    "channel": "stableronaldo",
@@ -3907,14 +3811,6 @@
   },
   {
    "channel": "stableronaldo",
-   "title": "hoodie in a tub",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/StrongPopularChinchillaTF2John-cpObHOIwHcaXH41W",
-   "created": 1797084821
-  },
-  {
-   "channel": "stableronaldo",
    "title": "Ron???",
    "views": 1,
    "duration": 30.0,
@@ -3923,51 +3819,203 @@
   },
   {
    "channel": "stableronaldo",
-   "title": "bro is crashing out for no reason lol",
+   "title": "Los wtf?",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/stableronaldo/clip/ExcitedSnappyKleeTebowing-RH1dpfTFaYWh7eCz",
-   "created": 1797037533
+   "url": "https://www.twitch.tv/stableronaldo/clip/BoredSparklyLampLitty-qQxxd4_AWjw4sFtg",
+   "created": 1797084463
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Jynxzis first time?",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/ImpossiblePrettiestKoalaSeemsGood-9bHLyMjMtf2vKLId",
+   "created": 1797084259
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "hoodie in a tub",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/StrongPopularChinchillaTF2John-cpObHOIwHcaXH41W",
+   "created": 1797084821
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "translate",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/ExcitedFurryPigBigBrother-lhgmgE1xDfmGWUho",
+   "created": 1797056966
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "stawww",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/SplendidObliviousGrasshopperDoggo-XBIrWBp40SGmIL1V",
+   "created": 1797060960
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "Ron gets his first dub of the new season\ud83d\udd25",
+   "views": 1,
+   "duration": 36.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/BlueInventivePastaDAESuppy-EThihK9iSRhTVR_Z",
+   "created": 1797061765
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "ron finds stormbreaker",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/SeductiveElatedHeronKappaRoss-Yl818dWRES7hAsbD",
+   "created": 1797064676
+  },
+  {
+   "channel": "stableronaldo",
+   "title": "ron rides drake",
+   "views": 1,
+   "duration": 28.0,
+   "url": "https://www.twitch.tv/stableronaldo/clip/RenownedSillyDragonflyTooSpicy-Ib2RrXSjvrfN7YOY",
+   "created": 1797064489
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "!DROPS \u2705 !GiftSub \u2705 SSF Blood Duelist | Path of Exile 2 1.0 Launch! | @MissMikkaa on Socials",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/TrustworthyShakingWalrusJonCarnage-qJp6cqFuOG9xaDqg",
+   "created": 1797104256
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/PreciousSlickOwlRaccAttack-eO8PG_t1Ae9LMzY8",
+   "created": 1797101760
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/LaconicMistyJamJonCarnage-C3rS18TeQxpzSZyH",
+   "created": 1797102044
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "!DROPS \u2705 !GiftSub \u2705 SSF Blood Duelist | Path of Exile 2 1.0 Launch! | @MissMikkaa on Socials",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/ExuberantAnnoyingAlpacaDxCat-AP20QB95sDmz8kUT",
+   "created": 1797103088
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/LaconicMistyJamJonCarnage-C3rS18TeQxpzSZyH",
+   "created": 1797102044
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/SpicySweetTurnipCorgiDerp-hxO9g3gdPSRNo7Jz",
+   "created": 1797100453
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/ProtectiveCrispyButterTwitchRPG-eb3TbeqNgWFWk7-r",
+   "created": 1797098537
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/NaiveAmazingBearItsBoshyTime-2pmSytR4r1LuiRgo",
+   "created": 1797098032
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/MotionlessFragileMeatloafArgieB8-corUCj3ajg7kYUeF",
+   "created": 1797098844
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "EXODUS DEMO HYPE! | !Exodus #ad",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/SmallStrongFerretShadyLulu-CqTnzGCG8QGOjvDh",
+   "created": 1797100479
   },
   {
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/KitschyDreamyLobsterDogFace-8SjlieFfdOV235wQ",
-   "created": 1797088140
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "worst boss, math!?!",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/GrossSneakyCaterpillarBCWarrior-lxw3lwz9Cr4qd4k3",
-   "created": 1797098074
+   "url": "https://www.twitch.tv/missmikkaa/clip/AwkwardTallOwlShadyLulu-poNcczMijbLsGxrB",
+   "created": 1797089584
   },
   {
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
    "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/AgileResoluteWheelChefFrank-DWYS6nntKjDUMrCr",
-   "created": 1797091263
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "\ud83d\udc4b\ud83d\udc4b",
-   "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/ImpossibleSmellyUdonBCouch-kiuP33rsPHknjyIL",
-   "created": 1797091554
+   "url": "https://www.twitch.tv/missmikkaa/clip/AuspiciousKitschyClipsmomKappaRoss-TY9WD_QcM3kqQ5YC",
+   "created": 1797089058
   },
   {
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/VenomousAmericanWaffleWholeWheat-szAykLJ4QEUP18eU",
-   "created": 1797091167
+   "url": "https://www.twitch.tv/missmikkaa/clip/HonestBoringNostrilSuperVinlin-CCPXTvD34hEV2mJQ",
+   "created": 1797090026
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/GloriousJazzyFlyResidentSleeper-orB80RMrM0FhYMVi",
+   "created": 1797087848
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "views": 1,
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/SoftCorrectDogeRalpherZ-uvhL2Xx35laSSlHL",
+   "created": 1797089826
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "views": 1,
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/DoubtfulEnergeticHamsterANELE-QkTR7Hk1khJZx1QK",
+   "created": 1797090356
+  },
+  {
+   "channel": "missmikkaa",
+   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "views": 1,
+   "duration": 45.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/CleanSoftTofuChocolateRain-i-D9qBS-58M17GMP",
+   "created": 1797087141
   },
   {
    "channel": "missmikkaa",
@@ -3990,22 +4038,6 @@
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/FrailLitigiousDuckRickroll-9Frn5G7xVDwcVz8u",
-   "created": 1797088527
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/SoftCleverOkapiPoooound-0D3h4HLi-Mocd_Ns",
-   "created": 1797086229
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
    "url": "https://www.twitch.tv/missmikkaa/clip/KitschyDreamyLobsterDogFace-8SjlieFfdOV235wQ",
    "created": 1797088140
   },
@@ -4021,9 +4053,9 @@
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
-   "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/DoubtfulEnergeticHamsterANELE-QkTR7Hk1khJZx1QK",
-   "created": 1797090356
+   "duration": 30.0,
+   "url": "https://www.twitch.tv/missmikkaa/clip/HonestBoringNostrilSuperVinlin-CCPXTvD34hEV2mJQ",
+   "created": 1797090026
   },
   {
    "channel": "missmikkaa",
@@ -4037,41 +4069,17 @@
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/HonestBoringNostrilSuperVinlin-CCPXTvD34hEV2mJQ",
-   "created": 1797090026
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/DirtyEnchantingGarbageDeIlluminati-QNv8SZ7pJ4RLe8Oq",
-   "created": 1797091827
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
    "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/CleanSoftTofuChocolateRain-i-D9qBS-58M17GMP",
-   "created": 1797087141
+   "url": "https://www.twitch.tv/missmikkaa/clip/DoubtfulEnergeticHamsterANELE-QkTR7Hk1khJZx1QK",
+   "created": 1797090356
   },
   {
    "channel": "missmikkaa",
    "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
    "views": 1,
    "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/VenomousAmericanWaffleWholeWheat-szAykLJ4QEUP18eU",
-   "created": 1797091167
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/AwkwardTallOwlShadyLulu-poNcczMijbLsGxrB",
-   "created": 1797089584
+   "url": "https://www.twitch.tv/missmikkaa/clip/HonestRepleteMeatloafTBTacoLeft-H8JTKXiVt8wmLoDt",
+   "created": 1797090588
   },
   {
    "channel": "missmikkaa",
@@ -4082,76 +4090,20 @@
    "created": 1797089826
   },
   {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
+   "channel": "timthetatman",
+   "title": "n",
+   "views": 1,
+   "duration": 60.0,
+   "url": "https://www.twitch.tv/timthetatman/clip/BlitheGoldenFalconDansGame-qKJgYdArQVgjCIqz",
+   "created": 1797095910
+  },
+  {
+   "channel": "timthetatman",
+   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
    "views": 1,
    "duration": 45.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/AuspiciousKitschyClipsmomKappaRoss-TY9WD_QcM3kqQ5YC",
-   "created": 1797089058
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/HonestBoringNostrilSuperVinlin-CCPXTvD34hEV2mJQ",
-   "created": 1797090026
-  },
-  {
-   "channel": "missmikkaa",
-   "title": "2026 Games Tierlist! (only games I played) | EXODUS DEMO after | PoE 2 Tonight",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/missmikkaa/clip/GloriousJazzyFlyResidentSleeper-orB80RMrM0FhYMVi",
-   "created": 1797087848
-  },
-  {
-   "channel": "timthetatman",
-   "title": ".",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/AssiduousBloodyPastaFunRun-0cgjvvURiikahNfP",
-   "created": 1797013611
-  },
-  {
-   "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/NimbleTubularSwanJebaited-A0WeC1Y47bUG5y38",
-   "created": 1797013672
-  },
-  {
-   "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/SpineyImportantCodTBTacoRight-z9gk5mFjZWOZ1Azb",
-   "created": 1797013653
-  },
-  {
-   "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 30.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/PolishedCleanCookieDxCat-q-OT4MFC7ZzMjM7f",
-   "created": 1797014438
-  },
-  {
-   "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/CoyCrackyLampTTours-1x0l8KzVjvTmLIuA",
-   "created": 1797020999
-  },
-  {
-   "channel": "timthetatman",
-   "title": "NakedLobster",
-   "views": 1,
-   "duration": 27.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/BadPolitePoultryStoneLightning-09CHNWvpHVIphiOa",
-   "created": 1797031132
+   "url": "https://www.twitch.tv/timthetatman/clip/ProudRoundTortoiseRalpherZ-GVR7o7gZ0TR_tXoI",
+   "created": 1797021015
   },
   {
    "channel": "timthetatman",
@@ -4163,22 +4115,6 @@
   },
   {
    "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/ResourcefulAcceptableSmoothieFeelsBadMan-E4Kdfz6gnDcMa3g5",
-   "created": 1797014653
-  },
-  {
-   "channel": "timthetatman",
-   "title": "\ud83d\ude2d\ud83d\udc4cWE GOOD BRO \u270c\ufe0fFIRST PERSON FORTNITE IS HERE\ud83d\udcaf\ud83d\udd25",
-   "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/AliveReliableGarbageJonCarnage-n4ktyVLFnCgE5odR",
-   "created": 1797015044
-  },
-  {
-   "channel": "timthetatman",
    "title": "7",
    "views": 1,
    "duration": 60.0,
@@ -4187,11 +4123,11 @@
   },
   {
    "channel": "timthetatman",
-   "title": "n",
+   "title": "NakedLobster",
    "views": 1,
-   "duration": 60.0,
-   "url": "https://www.twitch.tv/timthetatman/clip/BlitheGoldenFalconDansGame-qKJgYdArQVgjCIqz",
-   "created": 1797095910
+   "duration": 27.0,
+   "url": "https://www.twitch.tv/timthetatman/clip/BadPolitePoultryStoneLightning-09CHNWvpHVIphiOa",
+   "created": 1797031132
   }
  ]
 }
